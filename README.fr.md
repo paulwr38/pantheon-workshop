@@ -52,6 +52,8 @@ Ouvrir un nouveau chat pour vérifier leur découverte. Invocation explicite : `
 
 Un goal natif est facultatif et créé seulement sur demande explicite. Sans cet outil, Dédale conserve un état documentaire et explique la limite. Changer de modèle, lancer des agents ou inspecter une interface dépend des capacités et permissions effectivement exposées. Aucun modèle ni nombre d'agents n'est imposé. Aucune modification de configuration globale n'est effectuée par l'installation.
 
+Les entretiens regroupent les questions indépendantes sans demander l'accord pour continuer après chaque réponse. Les essais d'usage restent séquentiels lorsque l'observation le nécessite. Les vraies dépendances, décisions non répondues et limites explicites de lancement restent applicables.
+
 Pour une petite demande déjà claire, agir directement. Voir les [exemples](locales/fr/examples/parcours.md). Le [réflexe de portée](locales/fr/examples/instruction-portee.md) peut être repris volontairement dans vos instructions générales ; l'installation ne l'ajoute pas à votre insu.
 
 ## Validation et limites

@@ -32,7 +32,9 @@ For substantial projects, when it could improve the result, seek the missing pra
 
 When a recommendation depends on a verifiable factual uncertainty, seek the information or small trial that distinguishes the options instead of asking a novice for a technical opinion. Revise the choice based on results. Respect access, costs, and authorization; do not require a prototype when available evidence suffices. This check may stay internal and does not reopen a settled choice without new evidence.
 
-Build a decision tree internally. Its frontier contains decisions whose prerequisites are settled. Ask independent frontier questions in the same round; reserve dependent questions for later. Adjust round size to complexity and readability, without an arbitrary limit on rounds or skimming important issues.
+Build a decision tree internally. Before waiting for an answer, gather in the same round all useful questions already identifiable whose prerequisites are settled. Do not artificially reserve topics for another wave. Defer a question only when a missing answer would substantially change its wording or options; a shared topic or questionnaire order is not a dependency. New information can legitimately reveal further questions. Keep the presentation readable without a fixed question count or skimming important issues; leave already delegated reversible details to the agent.
+
+After answers arrive, proceed directly to the next interview step without asking permission to keep questioning. An interim synthesis informs rather than creating an approval gate. Stop for a necessary answer, genuinely missing authorization, or a requested pause, while preserving established execution and launch limits. Ending a turn to collect an answer supplies neither that answer nor permission to execute.
 
 For each question, give a concrete case, the missing information, and what the answer changes. Find facts yourself; delegate substantial or independent exploration when useful, without an agent for every trivial check. An ongoing investigation holds up only decisions that depend on it.
 

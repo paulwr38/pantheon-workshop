@@ -70,6 +70,8 @@ Open a new chat to check discovery. Invoke skills explicitly using the IDs above
 
 A native goal is optional and created only on explicit request. Without that tool, Daedalus maintains documentary state and explains the limitation. Model selection, subagents, source access, and UI inspection depend on exposed tools and permissions. The skills cannot add missing capabilities or override authorization.
 
+Interviews group independent questions rather than requesting permission to continue after every answer. Usage trials stay sequential when observation requires it. Real dependencies, unanswered decisions, and explicit launch limits still apply.
+
 For small, clear requests, act directly. See [fictional examples](examples/workflows.md). The [scope rule](examples/scope-rule.md) can be voluntarily added to general instructions; installation does not add it automatically.
 
 ## Validation and limitations

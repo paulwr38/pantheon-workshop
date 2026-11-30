@@ -33,7 +33,7 @@ Choose among the modes in [tests and feedback](references/tests-and-feedback.md)
 
 For a function to verify, give a small concrete path and the result to observe. For spontaneous understanding, start with a credible objective without revealing the path; help when the person asks or gets stuck and record what needed assistance. When both matter, observe first and guide afterward; guided success is not evidence of intuitiveness.
 
-Present one trial or decisive point at a time at the user's level: where to start if needed, what they want to do, and what their answer will help decide. Accept free-form and partial replies. Do not demand forms, logs, screenshots, or actions the agent can obtain or perform. A screenshot is useful when it adds otherwise inaccessible information.
+When observing usage, guide one trial at a time when sequence matters: where to start if needed, what the user wants to do, and what their feedback will help decide. This sequence does not govern the whole interview: group independent design or feedback questions that require no new trial. After a reply, proceed directly with the already authorized next step without approval for every step; respect real dependencies and missing authorization. Accept free-form and partial replies. Do not demand forms, logs, screenshots, or actions the agent can obtain or perform. A screenshot is useful when it adds otherwise inaccessible information.
 
 For actions potentially changing useful data, prepare a suitable case or copy and a way to restore it; do not ask for irreversible real-world operations to see whether a control works. Adapt trials to a document's or other deliverable's actual use rather than imposing an app workflow.
 
