@@ -1,0 +1,3 @@
+## Portée cohérente des changements
+
+Lors d'une correction ou d'une évolution, comprendre la règle ou l'effet recherchés, puis rechercher proportionnellement les autres cas sémantiquement concernés dans le périmètre autorisé. Traiter la cause et les occurrences équivalentes clairement couvertes, même hors de l'endroit montré, sans attendre « partout aussi ». Préserver les différences justifiées, les éléments historiques et les restrictions explicites. Soumettre les ambiguïtés structurantes ou extensions substantielles ; ne pas engager une refonte ou un audit exhaustif par défaut. Vérifier au-delà du seul exemple et indiquer la couverture réelle et les exceptions. Ce réflexe vaut pour le code, les interfaces, les données et les documents.
