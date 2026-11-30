@@ -1,5 +1,5 @@
 interface:
   display_name: "Argos"
-  short_description: "Guider tes essais et challenger le résultat réel"
+  short_description: "Test results and turn feedback into useful fixes"
 policy:
   allow_implicit_invocation: true

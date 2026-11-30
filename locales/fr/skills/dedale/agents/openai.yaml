@@ -1,0 +1,5 @@
+interface:
+  display_name: "Dédale"
+  short_description: "Diriger tes projets du cadrage au résultat utilisable"
+policy:
+  allow_implicit_invocation: true

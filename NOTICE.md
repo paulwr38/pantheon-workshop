@@ -1,10 +1,14 @@
-# Crédits et provenance
+# Credits and provenance
 
-- **Benjamin Code (bdebon)** : [Rodin original](https://gist.github.com/bdebon/e22d0b728abc5f393227440907b334cf), origine de la démarche de discussion critique. Le Rodin de ce dépôt est réécrit : vérification des faits, rôle limité à la demande et profondeur proportionnée. Le gist original, sa persona permanente et ses consignes personnelles ne sont pas redistribués. Nous ne plaçons pas ce gist sous notre licence.
-- **Matt Pocock** : [skills/grilling](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/productivity/grilling/SKILL.md), inspiration adaptée pour le questionnement par dépendances et la recherche des faits par l'agent dans Socrate. Sa notice MIT est conservée ci-dessous.
-- Sources méthodologiques consultées, sans installation de leur framework ni reprise de leurs scripts : [Superpowers](https://github.com/obra/superpowers), [Anthropic Skills](https://github.com/anthropics/skills), [Trail of Bits, analyse des variantes](https://github.com/trailofbits/skills/tree/main/plugins/variant-analysis) et [GOV.UK, essais d'utilisabilité](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing).
+[Français](NOTICE.fr.md)
 
-Ces projets ne sont ni des dépendances requises, ni des partenaires ou garants de ce dépôt. Aucun texte de Trail of Bits n'est embarqué ; le principe général de rechercher des cas équivalents est formulé pour ce projet.
+- **Benjamin Code (bdebon)**: [original Rodin](https://gist.github.com/bdebon/e22d0b728abc5f393227440907b334cf), the origin of the critical discussion approach. This repository's Rodin is rewritten with factual verification, a role bounded to the request, and proportionate depth. The original gist, its permanent persona, and personal instructions are not redistributed. This repository's license does not relicense that gist.
+- **Matt Pocock**: [grilling](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/productivity/grilling/SKILL.md), adapted inspiration for dependency-based questioning and agent-owned factual research in Socrates. The MIT notice is retained below.
+- Methodological sources consulted, without installing their frameworks or bundling their scripts: [Superpowers](https://github.com/obra/superpowers), [Anthropic Skills](https://github.com/anthropics/skills), [Trail of Bits variant analysis](https://github.com/trailofbits/skills/tree/main/plugins/variant-analysis), and [GOV.UK usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing).
+
+These projects are not required dependencies, partners, or guarantors. No Trail of Bits text is bundled; the general principle of looking for equivalent cases is expressed for this project.
+
+English and French editions share the same workflow intent. Translating skill names for display does not change their stable invocation IDs.
 
 ## Matt Pocock — MIT
 

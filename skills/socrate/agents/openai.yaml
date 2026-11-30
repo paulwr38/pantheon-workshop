@@ -1,5 +1,5 @@
 interface:
-  display_name: "Socrate"
-  short_description: "Approfondir, challenger et cadrer tes projets"
+  display_name: "Socrates"
+  short_description: "Explore, challenge, and frame your project"
 policy:
   allow_implicit_invocation: true

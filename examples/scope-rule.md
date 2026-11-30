@@ -1,0 +1,3 @@
+# Coherent scope of changes
+
+When correcting or changing something, understand the intended rule or effect, then proportionately look for other semantically affected cases within the authorized scope. Address the cause and clearly covered equivalents beyond the example without waiting for “everywhere too?” Preserve justified differences, historical material, and explicit limits. Seek decisions on consequential ambiguity or substantial extensions; do not default to redesign or exhaustive audit. Verify beyond the example and report actual coverage and exceptions. This applies to code, interfaces, data, and documents.

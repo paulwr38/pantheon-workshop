@@ -2,61 +2,89 @@
 
 *A workshop of specialized AI skills to question, reason, build, and verify.*
 
-Quatre skills en français pour examiner une idée, cadrer un projet, conduire sa réalisation et éprouver le résultat.
+**English** · [Français](README.fr.md)
 
-**Version 0.1 expérimentale.** Conçue et exercée avec Codex desktop sous Windows. Les instructions peuvent aider ; elles ne garantissent ni autonomie parfaite, ni économie de tokens, ni absence d'oubli.
+Four complementary skills for rigorous discussion and practical delivery. Use them independently or together; there is no mandatory chain.
 
-| Besoin | Skill |
-| --- | --- |
-| Mettre un raisonnement à l'épreuve, sans projet obligatoire | [Rodin](skills/rodin/SKILL.md) |
-| Clarifier une intention et des décisions importantes | [Socrate](skills/socrate/SKILL.md) |
-| Organiser, réaliser, intégrer et vérifier un chantier | [Dédale](skills/dedale/SKILL.md) |
-| Essayer un livrable ou exploiter un retour d'usage | [Argos](skills/argos/SKILL.md) |
+| Need | Skill | Invocation |
+| --- | --- | --- |
+| Challenge a thesis or interpretation without starting a project | [Rodin](skills/rodin/SKILL.md) | `$rodin` |
+| Clarify intentions and consequential decisions | [Socrates](skills/socrate/SKILL.md) | `$socrate` |
+| Lead, integrate, and verify substantial work | [Daedalus](skills/dedale/SKILL.md) | `$dedale` |
+| Try a deliverable or work through usage feedback | [Argos](skills/argos/SKILL.md) | `$argos` |
 
-## Ce que la méthode cherche à améliorer
+**Experimental v0.1.** Developed with Codex desktop on Windows. These instructions do not guarantee perfect autonomy, token savings, or complete recall. English translations have structural and semantic checks; broad effectiveness across projects and platforms remains unmeasured.
 
-- Distinguer un besoin, un exemple de solution et une décision confirmée.
-- Comparer de vraies alternatives et motiver autant l'accord que le désaccord.
-- Préserver les demandes initiales et tenir à jour les documents vivants utiles.
-- Rechercher les autres cas concernés par une correction, tout en conservant les différences justifiées.
-- Adapter modèles, agents et contrôles au travail réel, sans plafond d'agents à atteindre ni revue systématique.
+## What this workshop is for
 
-## Installation dans Codex
+- Distinguish a need, an example solution, and a confirmed decision.
+- Compare credible alternatives and justify both agreement and disagreement.
+- Preserve initial requirements and update relevant live project documents.
+- Find other cases affected by a correction while preserving justified differences.
+- Adapt models, agents, and checks to actual work, without fixed model names, target agent counts, or automatic review chains.
 
-Télécharger ou cloner ce dépôt. Copier les dossiers souhaités de `skills/` dans le répertoire personnel de skills utilisé par votre environnement. La [documentation officielle](https://learn.chatgpt.com/docs/build-skills) décrit les emplacements actuels ; `~/.agents/skills/` est un emplacement utilisateur documenté. Certaines installations utilisent aussi `~/.codex/skills/`. Réutiliser l'emplacement reconnu chez vous et éviter les doublons de même nom.
+## Install one language edition
 
-Exemple PowerShell, depuis la racine du dépôt :
+The default [skills/](skills/) directory contains English instructions. The [French edition](locales/fr/skills/) preserves the original French instructions. Both use the same stable IDs: `rodin`, `socrate`, `dedale`, and `argos`. English display names Socrates and Daedalus do not change their invocation IDs.
+
+**Choose one edition per skill.** Do not install both editions under the same name. The English edition follows the user's language and preferred tone; English instructions do not force English replies. You can install just one skill.
+
+Download or clone this repository. Copy the desired skill folders to the personal skills directory recognized by your environment. The [official documentation](https://learn.chatgpt.com/docs/build-skills) describes current locations; `~/.agents/skills/` is a documented user location. Some installations also recognize `~/.codex/skills/`. Reuse a recognized location and avoid duplicate skill names.
+
+PowerShell, from the repository root:
 
 ```powershell
+$source = './skills' # French edition: './locales/fr/skills'
 $destination = Join-Path $HOME '.agents/skills'
 New-Item -ItemType Directory -Path $destination -Force | Out-Null
 foreach ($name in @('rodin', 'socrate', 'dedale', 'argos')) {
     $target = Join-Path $destination $name
-    if (Test-Path -LiteralPath $target) { throw "Skill déjà présent : $target. Comparer avant de remplacer." }
-    Copy-Item -LiteralPath (Join-Path './skills' $name) -Destination $target -Recurse
+    if (Test-Path -LiteralPath $target) { throw "Skill already exists: $target. Compare before replacing." }
+    Copy-Item -LiteralPath (Join-Path $source $name) -Destination $target -Recurse
 }
 ```
 
-Les dossiers sont autonomes : installer seulement Argos ou Rodin est possible. Le trio projet coopère lorsqu'il est disponible et fournit une suite directe sinon. Les skills spécialisés de code, UX ou documents restent utiles.
+macOS or Linux, from the repository root:
 
-Ouvrir un nouveau chat pour vérifier leur découverte. Invocation explicite : `$rodin`, `$socrate`, `$dedale`, `$argos`. La sélection implicite est autorisée par les métadonnées, sans garantie de déclenchement pour chaque formulation. Dans un chat existant, demander de relire la version installée.
+```sh
+source_dir=./skills # French edition: ./locales/fr/skills
+destination_dir="$HOME/.agents/skills"
+mkdir -p "$destination_dir"
+for name in rodin socrate dedale argos; do
+  if [ -e "$destination_dir/$name" ]; then
+    printf 'Skill already exists: %s. Compare before replacing.\n' "$name" >&2
+    exit 1
+  fi
+  cp -R "$source_dir/$name" "$destination_dir/$name"
+done
+```
 
-## Utilisation sans chaîne obligatoire
+The shell commands are provided for installation; macOS/Linux runtime behavior has not been independently qualified here. Installation does not edit global settings, model configuration, or permissions.
 
-« $socrate, aide-moi à préciser ce projet » peut être suivi de « $dedale, réalise le cadrage validé ». Dédale conserve ensuite la direction : Argos aide pour les retours ; Socrate revient seulement pour une décision importante encore incertaine. Rodin peut travailler à part. Un relais ne nécessite ni autre chat ni nouveau sous-agent.
+Open a new chat to check discovery. Invoke skills explicitly using the IDs above, or let matching select them: implicit invocation is enabled, without a guarantee for every phrasing. Ask an existing chat to reread the installed version after an update. Specialist code, security, UX, and document skills remain useful.
 
-Un goal natif est facultatif et créé seulement sur demande explicite. Sans cet outil, Dédale conserve un état documentaire et explique la limite. Changer de modèle, lancer des agents ou inspecter une interface dépend des capacités et permissions effectivement exposées. Aucun modèle ni nombre d'agents n'est imposé. Aucune modification de configuration globale n'est effectuée par l'installation.
+## Cooperate without ceremony
 
-Pour une petite demande déjà claire, agir directement. Voir les [exemples](examples/parcours.md). Le [réflexe de portée](examples/instruction-portee.md) peut être repris volontairement dans vos instructions générales ; l'installation ne l'ajoute pas à votre insu.
+“$socrate, help me frame this project” can lead to “$dedale, implement the agreed brief.” Daedalus then retains delivery ownership. Argos handles useful trials and feedback; Socrates returns for consequential unresolved decisions. Rodin can work separately. Handoffs do not require separate chats or agents.
 
-## Validation et limites
+A native goal is optional and created only on explicit request. Without that tool, Daedalus maintains documentary state and explains the limitation. Model selection, subagents, source access, and UI inspection depend on exposed tools and permissions. The skills cannot add missing capabilities or override authorization.
 
-Les quatre packages ont une validation structurelle. Des scénarios synthétiques exercent notamment la distinction exemple/décision, les retours locaux, la cohérence des corrections et la préservation d'exceptions. Des usages personnels ont guidé les révisions ; aucun transcript ni rapport privé n'est distribué.
+For small, clear requests, act directly. See [fictional examples](examples/workflows.md). The [scope rule](examples/scope-rule.md) can be voluntarily added to general instructions; installation does not add it automatically.
 
-Ce dépôt n'est pas un benchmark comparatif. Les gains de qualité, temps ou tokens restent à mesurer sur des tâches représentatives. La mise à jour documentaire est une obligation de travail quand l'agent dispose du contexte et des accès, pas un service d'arrière-plan.
+## Validation and limitations
 
-Pour vérifier le paquet : installer Python et PyYAML, puis lancer `python scripts/validate_skills.py`. La CI effectue les mêmes contrôles de structure et de liens locaux ; elle ne mesure pas le jugement des skills.
+Both language editions receive structural and local-link checks. Synthetic exercises cover example/decision distinctions, focused feedback, coherent propagation, and preserved exceptions. Personal usage informed earlier revisions; no private transcripts or audit reports are distributed.
 
-## Origines et licence
+This is not a comparative benchmark. Quality, time, and token gains require measurement on representative work. Updating documents is an agent responsibility when context and access are available, not a background synchronization service.
 
-[Crédits et provenance](NOTICE.md). Contributions de ce dépôt sous [licence MIT](LICENSE), avec conservation de la notice tierce. Rodin est une réécriture inspirée de Benjamin Code ; le texte original de son gist n'est pas inclus.
+With Python 3.9+ and PyYAML installed, run:
+
+```sh
+python scripts/validate_skills.py
+```
+
+CI runs the same package and link checks for both editions; it does not measure judgment. Contributions should update corresponding language editions when behavior changes and describe any intentional differences.
+
+## Origins and license
+
+See [credits and provenance](NOTICE.md). Repository contributions are available under the [MIT license](LICENSE), retaining the third-party notice. Rodin is a rewrite inspired by Benjamin Code; his original gist is not bundled.

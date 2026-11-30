@@ -1,0 +1,5 @@
+interface:
+  display_name: "Argos"
+  short_description: "Guider tes essais et challenger le résultat réel"
+policy:
+  allow_implicit_invocation: true

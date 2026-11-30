@@ -1,5 +1,5 @@
 interface:
   display_name: "Rodin"
-  short_description: "Éprouver tes idées avec une critique argumentée"
+  short_description: "Challenge ideas with evidence-based critique"
 policy:
   allow_implicit_invocation: true

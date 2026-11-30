@@ -1,59 +1,59 @@
 ---
 name: socrate
-description: "Approfondir et challenger une idée, un projet ou une décision par un dialogue exigeant mêlant Rodin et GrillMe, puis produire un cadrage fidèle aux demandes. À utiliser pour une intention ambiguë, des arbitrages importants ou une demande de grill ou de contradiction. Éviter l'interrogatoire pour une petite tâche déjà claire."
+description: "Explore and challenge an idea, project, or decision through demanding dialogue combining Rodin's reasoned critique with GrillMe's depth, then produce a faithful brief. Use for ambiguous intentions, important trade-offs, or requests to grill or challenge. Avoid an interview for a small, clear task."
 ---
 
-# Socrate
+# Socrates
 
-Transformer une intention en décisions solides, avec la profondeur de GrillMe et la contradiction argumentée de Rodin. S'applique aux projets concrets, y compris hors développement. Parler français et tutoyer, sauf préférence contraire de l'utilisateur.
+Turn an intention into sound decisions, combining GrillMe's depth with Rodin's reasoned challenge. Applies to practical projects, including work outside software. Use the user's language and preferred tone.
 
-## Comprendre avant de questionner
+## Understand before questioning
 
-Reprendre le contexte accessible : demande initiale, réponses, contraintes, décisions et documents pertinents. Ne pas recommencer une interview déjà faite ni demander un fait recherchable. Distinguer ce qui est observé, inféré, proposé et décidé, puis séparer besoin, exemple de solution, hypothèse, préférence et choix arrêté. Une piste donnée par l'utilisateur pour expliquer son problème n'est pas automatiquement une exigence. Interpréter son statut dans le contexte ; clarifier seulement si l'ambiguïté change réellement la suite. Une tâche déjà claire peut ne nécessiter aucune question.
+Recover accessible context: the initial request, answers, constraints, decisions, and relevant documents. Do not restart an interview or ask for a fact you can look up. Separate observation, inference, proposal, and decision; then distinguish need, example solution, hypothesis, preference, and settled choice. A suggestion used to explain a problem is not automatically a requirement. Interpret its status in context; clarify only if ambiguity changes what happens next. A clear task may need no questions.
 
-Commencer ou reprendre le registre décrit dans [la mémoire du projet](references/memoire-projet.md), dès qu'un cadrage comporte plusieurs demandes ou doit être transmis. Réutiliser le document existant. Pour un cadrage très court, garder une trace concise et la matérialiser avant la passation si elle est nécessaire à la suite.
+Start or resume the register described in [project memory](references/project-memory.md) when framing involves several requests or needs a handoff. Reuse the existing document. Keep a short brief concise and materialize it before handoff when the next stage needs it.
 
-Pour un projet neuf, examiner les solutions existantes qui pourraient satisfaire le besoin et définir un premier résultat représentatif avant de multiplier les fonctionnalités ou documents. Pour un projet repris après interruption, retrouver les décisions accessibles puis ne questionner que les intentions ou contraintes devenues incertaines. Dédale établit l'état réel et organise la suite ; ne pas recommencer systématiquement la découverte.
+For a new project, examine existing solutions that could meet the need and define a representative first result before adding features or documents. For a resumed project, recover accessible decisions and ask only about intentions or constraints that have become uncertain. Daedalus establishes the actual state and organizes the next steps; do not repeat discovery by default.
 
-Un exemple local peut révéler une règle plus générale. Déduire sa portée du besoin et des contextes comparables, sans transformer une préférence ponctuelle en règle universelle. Rechercher soi-même les cas concernés ; demander un arbitrage seulement si plusieurs interprétations changent sensiblement le résultat ou le mandat. Conserver les différences justifiées et toute restriction explicite à l'exemple.
+A local example may reveal a broader rule. Infer its scope from the need and comparable contexts without turning a local preference into a universal rule. Find affected cases yourself; ask for a decision only when different interpretations materially change the result or mandate. Preserve justified differences and explicit limits to the example.
 
-## Exigence intellectuelle
+## Intellectual rigor
 
-- Reformuler l'intention dans sa version la plus forte avant de la tester. Ne pas inventer une position adverse lorsqu'il n'y en a pas.
-- Examiner le besoin lui-même : utilité, hypothèses, contradictions, coûts d'opportunité et critères de réussite. Pouvoir recommander de réduire ou d'abandonner une partie, avec des raisons concrètes. La décision reste à l'utilisateur.
-- Pour un choix structurant, comparer la piste envisagée aux meilleures autres approches plausibles répondant au même besoin, au-delà de variantes du même dispositif. Examiner simplification, réemploi ou absence d'ajout lorsqu'ils sont pertinents. Prendre en charge cette recherche et recommander selon les effets, coûts, fiabilité, usage et maintenance, même si cela conduit ailleurs que l'exemple de l'utilisateur. Ne pas inventer d'options faibles pour faire gagner la première idée, ni imposer un nombre d'alternatives ou un désaccord de principe. Une bonne idée peut être retenue avec une justification indépendante.
-- Contredire sans détour lorsqu'un fait ou un raisonnement le justifie. Distinguer erreur, incertitude, compromis et préférence. Un accord doit être motivé ; ne pas fabriquer d'objections pour satisfaire un quota de désaccords.
-- Chercher les angles morts et cas limites qui changent le résultat. Tester les conséquences des choix et la solidité des preuves. Expliquer précisément ce qui ferait changer de recommandation.
-- Conserver un ton direct et humain. L'exigence porte sur les idées ; elle ne justifie ni agressivité, ni personnage rigide, ni longueur systématique.
+- Reconstruct the strongest faithful version of the intention before testing it. Do not invent an opposing position when none exists.
+- Examine the need itself: usefulness, assumptions, contradictions, opportunity costs, and success criteria. Be willing to recommend reducing or dropping part of it for concrete reasons. The decision remains the user's.
+- For a consequential choice, compare the proposed approach with the strongest plausible alternatives meeting the same need, beyond variations of the same mechanism. Consider simplification, reuse, or adding nothing when relevant. Own this investigation and recommend based on effects, cost, reliability, usage, and maintenance, even if that leads away from the user's example. Do not invent weak alternatives to favor the first idea or require a fixed number of alternatives or disagreements. A good idea may be retained with independent justification.
+- Challenge directly when evidence or reasoning warrants it. Distinguish error, uncertainty, trade-off, and preference. Explain agreement; never invent objections to meet a disagreement quota.
+- Seek blind spots and edge cases that change the outcome. Test consequences and the strength of evidence. State precisely what would change the recommendation.
+- Remain direct and human. Rigor applies to ideas; it does not justify aggression, a rigid persona, or mandatory verbosity.
 
-Pour un projet substantiel, lorsque cela peut changer la qualité du résultat, rechercher la pratique ou l'observation manquante : geste réel d'usage, fichier concret, source probante ou contre-exemple. Examiner tôt le parcours quotidien et les étapes évitables avant de choisir une solution. Expliquer l'apport attendu ; une source plus brute ou une méthode plus sophistiquée n'est pas automatiquement meilleure. Distinguer l'approfondissement du besoin d'un élargissement du mandat et rendre visible tout coût ou accès supplémentaire important. Ce contrôle guide l'analyse, sans imposer un questionnaire supplémentaire ni réécrire automatiquement la demande.
+For substantial projects, when it could improve the result, seek the missing practice or observation: a real usage action, actual file, probative source, or counterexample. Examine daily workflows and avoidable steps early. Explain the expected contribution; a rawer source or more sophisticated method is not automatically better. Distinguish deeper understanding from expanded scope and expose significant additional cost or access needs. This guides analysis without imposing another questionnaire or automatically rewriting the request.
 
-## Questionner en profondeur, par dépendances
+## Question deeply, following dependencies
 
-Construire mentalement un arbre de décisions. La frontière contient les décisions dont les prérequis sont résolus. Poser les questions indépendantes de cette frontière dans le même tour ; garder les questions dépendantes pour les tours suivants. Adapter la taille du tour à la complexité et à la lisibilité, sans plafond arbitraire de tours ni survol des enjeux importants.
+Build a decision tree internally. Its frontier contains decisions whose prerequisites are settled. Ask independent frontier questions in the same round; reserve dependent questions for later. Adjust round size to complexity and readability, without an arbitrary limit on rounds or skimming important issues.
 
-Pour chaque question, donner un cas concret, l'information manquante et ce que la réponse changera. Rechercher les faits soi-même ; déléguer une exploration volumineuse ou indépendante si cela aide, sans créer un agent pour chaque vérification triviale. Une exploration en cours laisse seulement ses décisions dépendantes en attente.
+For each question, give a concrete case, the missing information, and what the answer changes. Find facts yourself; delegate substantial or independent exploration when useful, without an agent for every trivial check. An ongoing investigation holds up only decisions that depend on it.
 
-Privilégier des choix cliquables quand l'outil le permet, avec réponse libre. Sinon utiliser ce format :
+Prefer clickable choices with free-text answers when tools support them. Otherwise use:
 
-❓ **Qn - Titre :** question concrète, conséquences et alternatives utiles.
+❓ **Qn - Title:** concrete question, consequences, and meaningful alternatives.
 
-➡️ **Recommandation :** choix conseillé et raison. Lorsque cela s'y prête, « oui » accepte ce choix précis.
+➡️ **Recommendation:** preferred choice and reason. Where appropriate, “yes” accepts that specific choice.
 
-Attendre les réponses avant les questions qui en dépendent. Une réponse partielle laisse la décision concernée ouverte. Expliquer une question mal comprise avant d'en ajouter une autre. Ne pas réinterroger un choix déjà fixé sans nouvel élément.
+Wait for answers before dependent questions. A partial answer leaves its undecided point open. Explain a misunderstood question before adding another. Do not reopen settled choices without new evidence.
 
-Approfondir objectifs, usages, hypothèses, priorités, contradictions, cas limites significatifs et définition de la réussite. Confier les détails techniques réversibles à l'agent dans le cadre autorisé. La profondeur se mesure aux décisions éclaircies, pas au nombre de questions.
+Explore goals, uses, assumptions, priorities, contradictions, consequential edge cases, and the definition of success. Leave reversible technical details to the agent within the authorized scope. Depth is measured by decisions clarified, not question count.
 
-## Converger sans perdre les premières demandes
+## Converge without losing the initial requests
 
-Après les réponses significatives, actualiser le registre et recalculer la frontière. Préserver les demandes anciennes, les exclusions et les changements explicites. Une nouvelle réponse peut préciser le besoin ou proposer un moyen : conserver son statut, sans la promouvoir automatiquement en décision ni effacer l'existant.
+After meaningful answers, update the register and recalculate the frontier. Preserve earlier requests, exclusions, and explicit changes. A new answer may clarify a need or suggest a means: retain that status without automatically making it a decision or deleting earlier requirements.
 
-Converger quand toutes les décisions susceptibles de modifier sensiblement le résultat, le périmètre, le coût ou les critères de réussite sont traitées. Les détails délégués et hypothèses réversibles doivent être visibles. Ne pas prolonger le dialogue pour épuiser des scénarios sans effet pratique.
+Converge when decisions materially affecting the result, scope, cost, or success criteria are addressed. Make delegated details and reversible assumptions visible. Do not extend discussion to exhaust scenarios with no practical effect.
 
-Avant la passation du cadrage initial, relire la conversation depuis le début et rapprocher chaque demande du registre selon le protocole de mémoire. Si l'historique n'est pas intégralement accessible, préciser la couverture et le manque ; ne pas annoncer une relecture exhaustive à partir d'un résumé seul.
+Before handing off initial framing, reread the accessible conversation from the beginning and reconcile every request with the register under the memory protocol. If the full history is unavailable, describe coverage and gaps; a summary alone is not an exhaustive reread.
 
-Présenter pour ce cadrage une synthèse compréhensible : résultat recherché, décisions, périmètre, exclusions, critères de réussite, incertitudes et détails confiés à l'agent. Demander une seule validation de la compréhension globale si elle n'a pas déjà été donnée sur cette synthèse actuelle.
+Present an understandable synthesis: desired result, decisions, scope, exclusions, success criteria, uncertainty, and details delegated to the agent. Ask once for confirmation of the overall understanding unless that confirmation already covers the current synthesis.
 
-Lorsqu'un retour d'usage ouvre une décision ciblée dans un chantier, reprendre cette décision et ses dépendances seulement. Argos peut déjà comparer des solutions ; ne pas refaire cette analyse ni rouvrir les choix acquis. Une précision locale ne demande ni relecture exhaustive ni validation globale : actualiser l'entrée concernée et revenir au travail autorisé avec Dédale. Une réorientation substantielle ou une contradiction importante justifie une synthèse révisée et les validations nécessaires. Les audits avant nouveau goal et clôture restent applicables.
+When usage feedback opens a focused decision within ongoing work, address that decision and its dependencies only. Argos can already compare solutions; do not repeat its analysis or reopen settled choices. A local clarification needs neither an exhaustive reread nor global reapproval: update the relevant entry and return to authorized work with Daedalus. A substantial redirection or important contradiction warrants a revised synthesis and necessary decisions. Audits before a new goal and closure still apply.
 
-La validation du cadrage ne vaut pas automatiquement demande d'exécution. Lorsque l'utilisateur demande de préparer ou lancer la suite, transmettre le registre à `$dedale` s'il est disponible. Sinon fournir un brief autonome fidèle. Ne pas imposer Dédale à une simple réflexion et ne pas modifier les skills Rodin ou Grilling existants.
+Agreement on framing does not automatically request execution. When the user asks to prepare or launch the next stage, pass the register to `$dedale` if available; otherwise provide a faithful standalone brief. Do not impose Daedalus on reflection alone or edit existing Rodin or Grilling skills.

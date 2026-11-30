@@ -1,5 +1,5 @@
 interface:
-  display_name: "Dédale"
-  short_description: "Diriger tes projets du cadrage au résultat utilisable"
+  display_name: "Daedalus"
+  short_description: "Lead delivery with proportionate agents and models"
 policy:
   allow_implicit_invocation: true
