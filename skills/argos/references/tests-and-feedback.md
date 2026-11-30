@@ -24,6 +24,14 @@ Start with available comments: “I tried it,” “I cannot find it,” “that
 
 For example, “maybe a searchable list so the answers are not visible” contains both an objective and a candidate means. Compare relevant approaches and recommend based on the objective; preserve explicitly chosen formats. For criticism of a text's clarity, inspect the passage and intended understanding instead of inventing a technical failure.
 
+## Test a choice before scaling it
+
+When an uncertain usage assumption commits substantial production effort, choose a small example that exposes its effect and compare it with the strongest credible alternative. Start from the actual task: finding, understanding, comparing, editing, or reviewing. An excerpt or mockup may suffice before installation. Otherwise, retain the uncertainty until a useful trial is possible; do not simulate usage evidence.
+
+For example, when the user has chosen individual notes, show how a few concepts become linked notes and an overview. Check that each makes sense on its own and their relationships remain discoverable. Compare ways of splitting content that respect this choice, without reopening the preference or treating more notes as the objective. For a table, examine whether its form actually supports comparison and whether conversion preserves necessary information, links, and media; not every list needs a table.
+
+Feedback concerns the uncertain principle and its concrete consequences. It approves neither all content nor application. Reuse the established decision for equivalent cases; raise only differences that materially change the trade-off. When the choice is clear and sufficiently supported, proceed without another compulsory trial.
+
 ## Proportionate trace
 
 Add observations to the relevant reference entry or existing trial log. Create lightweight tracking in the authorized folder only when resumption requires it and none exists. The project owner retains control of shared documentation.

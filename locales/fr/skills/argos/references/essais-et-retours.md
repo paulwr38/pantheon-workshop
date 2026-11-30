@@ -24,6 +24,14 @@ Partir de ce qui existe : « j'ai essayé », « je ne trouve pas », « ce n'es
 
 Par exemple, « peut-être une liste recherchable pour ne pas voir les réponses » contient un objectif et un moyen candidat. Comparer le moyen aux autres approches pertinentes et recommander selon l'objectif ; préserver un choix de format explicitement arrêté. Pour une critique de clarté d'un texte, vérifier le passage et la compréhension attendue ; ne pas inventer une panne technique.
 
+## Éprouver un choix avant sa généralisation
+
+Quand une hypothèse d'usage incertaine engage beaucoup de production, choisir un petit exemple qui rende son effet appréciable et le comparer à la meilleure autre approche crédible. Partir de la tâche réelle : retrouver, comprendre, comparer, modifier ou réviser. Un extrait ou une maquette peut suffire avant installation. Sinon, conserver l'incertitude jusqu'au premier essai possible ; ne pas simuler une preuve d'usage.
+
+Par exemple, si l'utilisateur a choisi des notes individuelles, montrer comment quelques notions deviennent des fiches reliées et une vue d'ensemble. Vérifier qu'elles se comprennent seules et que leurs rapports restent retrouvables. Comparer des découpages compatibles avec ce choix, sans rouvrir la préférence ni multiplier les fiches comme objectif. Pour un tableau, examiner si sa forme facilite réellement la comparaison et si une conversion préserve les informations, liens et médias nécessaires ; toute liste n'appelle pas un tableau.
+
+Le retour porte sur le principe incertain et ses conséquences concrètes. Il ne vaut pas approbation de tous les contenus, ni autorisation d'appliquer. Réutiliser la décision acquise pour les cas équivalents ; soumettre seulement une différence qui change réellement l'arbitrage. Si le choix est clair et suffisamment étayé, poursuivre sans nouvel essai imposé.
+
 ## Trace proportionnée
 
 Ajouter l'observation à l'entrée pertinente du document de référence ou à un journal d'essais déjà utilisé. Créer une trace légère dans le dossier autorisé seulement si la reprise l'exige et qu'aucune n'existe. Le responsable du projet garde la maîtrise du document partagé.

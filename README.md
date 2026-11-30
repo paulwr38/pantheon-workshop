@@ -72,6 +72,8 @@ A native goal is optional and created only on explicit request. Without that too
 
 Interviews group independent questions rather than requesting permission to continue after every answer. Usage trials stay sequential when observation requires it. Real dependencies, unanswered decisions, and explicit launch limits still apply.
 
+When an uncertain usage choice would be costly to revise at scale, review a small concrete example early while independent work continues. Otherwise, proceed without a routine checkpoint. Provisional feedback remains separate from final validation and authorization. A blocked operation does not stop unrelated authorized work, and verification claims stay limited to actual coverage.
+
 For small, clear requests, act directly. See [fictional examples](examples/workflows.md). The [scope rule](examples/scope-rule.md) can be voluntarily added to general instructions; installation does not add it automatically.
 
 ## Validation and limitations

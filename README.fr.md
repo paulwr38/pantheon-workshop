@@ -54,6 +54,8 @@ Un goal natif est facultatif et créé seulement sur demande explicite. Sans cet
 
 Les entretiens regroupent les questions indépendantes sans demander l'accord pour continuer après chaque réponse. Les essais d'usage restent séquentiels lorsque l'observation le nécessite. Les vraies dépendances, décisions non répondues et limites explicites de lancement restent applicables.
 
+Lorsqu'un choix d'usage incertain coûterait cher à reprendre après généralisation, examiner tôt un petit exemple concret pendant que les travaux indépendants continuent. Sinon, avancer sans checkpoint systématique. Ce retour provisoire reste distinct des validations finales et autorisations. Une opération bloquée n'arrête pas les travaux autorisés indépendants ; les annonces de vérification restent limitées à leur couverture réelle.
+
 Pour une petite demande déjà claire, agir directement. Voir les [exemples](locales/fr/examples/parcours.md). Le [réflexe de portée](locales/fr/examples/instruction-portee.md) peut être repris volontairement dans vos instructions générales ; l'installation ne l'ajoute pas à votre insu.
 
 ## Validation et limites
