@@ -1,0 +1,5 @@
+interface:
+  display_name: "Socrate"
+  short_description: "Approfondir, challenger et cadrer tes projets"
+policy:
+  allow_implicit_invocation: true
