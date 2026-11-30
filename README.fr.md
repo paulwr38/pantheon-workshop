@@ -20,10 +20,11 @@ Quatre skills en français pour examiner une idée, cadrer un projet, conduire s
 ## Ce que la méthode cherche à améliorer
 
 - Distinguer un besoin, un exemple de solution et une décision confirmée.
-- Comparer de vraies alternatives et motiver autant l'accord que le désaccord.
+- Identifier les critères décisifs, comparer de vraies alternatives et motiver autant l'accord que le désaccord.
+- Choisir de petits contrôles pour départager les explications, puis vérifier l'effet sur le besoin.
 - Préserver les demandes initiales et tenir à jour les documents vivants utiles.
 - Rechercher les autres cas concernés par une correction, tout en conservant les différences justifiées.
-- Adapter modèles, agents et contrôles au travail réel, sans plafond d'agents à atteindre ni revue systématique.
+- Comparer les moyens autorisés selon l'effort total, y compris les gestes utilisateur ; adapter modèles, agents et contrôles sans plafond d'agents à atteindre ni revue systématique.
 
 ## Installation dans Codex
 

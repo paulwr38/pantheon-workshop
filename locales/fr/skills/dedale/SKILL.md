@@ -1,6 +1,6 @@
 ---
 name: dedale
-description: "Préparer un goal à partir d'une discussion cadrée et diriger son exécution jusqu'à un résultat utilisable : mémoire des exigences, modèles adaptés, sous-agents et recul critique. À utiliser pour créer un goal, organiser un chantier conséquent ou reprendre un projet qui s'enlise. Une petite tâche claire ne nécessite pas tout ce dispositif."
+description: "Diriger un chantier jusqu'à un résultat utilisable : exigences préservées, moyens adaptés, sous-agents, intégration et recul critique. À utiliser pour organiser une réalisation conséquente, reprendre un projet qui s'enlise ou préparer un goal explicitement demandé. Une petite tâche claire ne nécessite pas tout ce dispositif."
 ---
 
 # Dédale
@@ -34,6 +34,8 @@ Utiliser l'outil natif de goal quand il est disponible et demandé. Vérifier l'
 Si l'outil natif manque, fournir le texte exact du goal et l'état d'avancement dans le document. Annoncer cette limite sans prétendre qu'un goal natif a été créé ; poursuivre seulement le travail déjà autorisé.
 
 ## Diriger activement
+
+Avant une procédure coûteuse, et lorsqu'un outil ne permet pas la suite, comparer brièvement les familles de moyens plausibles et autorisés : outil direct, traitement local, import/export, automatisation ou intervention humaine selon les capacités réelles. Considérer l'effort total et les gestes demandés à l'utilisateur, sans inventaire exhaustif ni capacité supposée. Réexaminer le moyen si le volume, la répétition, la duplication ou l'attente rend sa charge disproportionnée, même si chaque étape réussit. Préserver résultat, preuves et mandat ; une autre voie ne doit jamais contourner un refus ou une restriction de sécurité.
 
 - Rester responsable du résultat global. Donner aux agents des missions cohérentes avec interfaces, contraintes, contexte nécessaire et livrables vérifiables. Fixer la réussite par le besoin servi, pas seulement par les fichiers produits ou le nombre de tests. Intégrer leurs travaux et vérifier les preuves ; un rapport « terminé » ne suffit pas. Faire reprendre une sortie insuffisante en nommant l'écart concret et la preuve attendue, sans répéter la même mission à l'identique.
 - Adapter le nombre et les modèles des agents au travail réellement indépendant. Regrouper les tâches trop fragmentées, réutiliser un agent qui connaît déjà le sujet et prévenir les écritures concurrentes sur les mêmes fichiers.

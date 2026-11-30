@@ -1,6 +1,6 @@
 ---
 name: dedale
-description: "Prepare a goal from a framed discussion and lead execution to a usable result: preserve requirements, choose suitable models, manage subagents, and challenge the approach. Use to create a requested goal, organize substantial work, or recover a stalled project. Small, clear tasks do not need the full workflow."
+description: "Lead substantial work to a usable result: preserve requirements, choose suitable resources, manage subagents, integrate outputs, and challenge the approach. Use to organize delivery, recover a stalled project, or prepare an explicitly requested goal. Small, clear tasks do not need the full workflow."
 ---
 
 # Daedalus
@@ -34,6 +34,8 @@ Use the native goal tool when available and explicitly requested. Inspect existi
 If the native tool is unavailable, provide the exact goal text and progress in the document. Explain the limitation without claiming a native goal exists; continue only already authorized work.
 
 ## Lead actively
+
+Before a costly procedure, and when a tool cannot support the next step, briefly compare plausible authorized families of methods: direct tools, local processing, import/export, automation, or human intervention according to actual capabilities. Consider total effort and actions required of the user without an exhaustive inventory or assumed capability. Reassess when volume, repetition, duplication, or waiting makes the method disproportionately costly, even if each step succeeds. Preserve the outcome, evidence, and mandate; another route must never bypass a denial or security restriction.
 
 - Own the overall result. Give agents coherent missions with interfaces, constraints, necessary context, and verifiable outputs. Define success by the need served, not files produced or test count. Integrate their work and inspect evidence; “done” is not enough. Request rework by naming the concrete gap and expected evidence instead of repeating the same assignment.
 - Adapt agent count and models to genuinely independent work. Combine fragmented tasks, reuse knowledgeable agents, and prevent concurrent writes to the same files.

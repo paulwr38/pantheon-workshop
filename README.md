@@ -18,10 +18,11 @@ Four complementary skills for rigorous discussion and practical delivery. Use th
 ## What this workshop is for
 
 - Distinguish a need, an example solution, and a confirmed decision.
-- Compare credible alternatives and justify both agreement and disagreement.
+- Identify decisive criteria, compare credible alternatives, and justify both agreement and disagreement.
+- Use small checks to distinguish explanations, then verify the effect on the underlying need.
 - Preserve initial requirements and update relevant live project documents.
 - Find other cases affected by a correction while preserving justified differences.
-- Adapt models, agents, and checks to actual work, without fixed model names, target agent counts, or automatic review chains.
+- Compare authorized methods by total effort, including user actions; adapt models, agents, and checks without fixed model names, target agent counts, or automatic review chains.
 
 ## Install one language edition
 

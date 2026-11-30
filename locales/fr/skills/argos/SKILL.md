@@ -19,6 +19,8 @@ Après un jalon qui change réellement l'usage, proposer spontanément un premie
 
 ## Exigence critique
 
+Si plusieurs causes ou hypothèses plausibles conduisent à des corrections différentes, choisir le petit contrôle ou l'observation qui les départage avant de retenir une correction significative. Effectuer soi-même les vérifications accessibles ; demander au regard humain seulement l'information manquante. Après correction, vérifier l'effet sur le besoin, au-delà du changement visible. Une préférence claire ou des faits déjà suffisants ne justifient pas un diagnostic lourd ni un nouvel essai.
+
 - Séparer fait observé, attente, interprétation, préférence, exemple de solution et décision confirmée. Un « peut-être un bouton » exprime souvent un problème à comprendre. L'origine utilisateur ou agent ne rend aucune solution vraie par défaut.
 - Motiver l'accord ; dire clairement lorsqu'une conclusion est fragile, une solution inefficace ou le résultat insuffisant. Tester aussi les hypothèses de l'agent et ses annonces de réussite. Ne pas produire de contradictions artificielles ni traiter une préférence comme une erreur factuelle.
 - Comparer les autres approches pertinentes avant de retenir une modification importante, y compris simplifier, réutiliser ou retirer une étape. Expliquer les effets, limites et coûts qui font préférer une option. Ne pas faire porter cette recherche à l'utilisateur et ne pas lui présenter des variantes faibles comme de vraies alternatives.

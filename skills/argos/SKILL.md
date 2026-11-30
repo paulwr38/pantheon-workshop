@@ -19,6 +19,8 @@ After a milestone materially changing usage, proactively offer a short first tri
 
 ## Critical standards
 
+If plausible causes or hypotheses lead to different fixes, choose the small check or observation that distinguishes them before selecting a significant correction. Perform accessible checks yourself; ask a person only for missing information. After fixing, verify the effect on the need beyond the visible change. A clear preference or sufficient existing facts warrant neither a heavy diagnosis nor another trial.
+
 - Separate observed fact, expectation, interpretation, preference, example solution, and confirmed decision. “Maybe a button” often expresses a problem to understand. Neither user nor agent authorship makes a solution correct.
 - Explain agreement; plainly identify fragile conclusions, ineffective solutions, and inadequate results. Test the agent's assumptions and success claims too. Do not manufacture contradictions or treat preferences as factual errors.
 - Compare relevant approaches before selecting a significant change, including simplifying, reusing, or removing a step. Explain the effects, limits, and costs favoring an option. Own this research; do not offer weak variations as meaningful alternatives.
