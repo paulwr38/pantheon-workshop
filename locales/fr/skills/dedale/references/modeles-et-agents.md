@@ -1,50 +1,23 @@
-# Choisir les moyens pendant le chantier
+# Choisir les moyens au coût complet
 
-Optimiser le coût total d'un résultat accepté : contexte, raisonnement, outils, coordination, vérification et reprises. Le moins de tokens par appel ne garantit ni le coût ni le temps le plus bas. Les quotas d'abonnement ne se déduisent pas automatiquement des tarifs API.
+Le coût utile comprend contexte, raisonnement, outils, coordination, contrôles et reprises jusqu'à un résultat accepté. Ni le prix par appel, ni le nombre d'agents, ni le compteur de tests ne suffit. Ne pas convertir quotas d'abonnement en tarifs API ou en tokens supposés.
 
-## Modèles actuels
+## Modèles et effort
 
-À chaque nouveau lancement conséquent, vérifier les modèles et réglages réellement exposés dans l'environnement, puis consulter une recommandation officielle actuelle pour cette surface. Réutiliser une vérification récente de la même session si elle reste pertinente. Actualiser après un changement de disponibilité, une nouvelle version significative ou un résultat qui remet le choix en cause ; ne pas refaire une recherche web à chaque petite sous-tâche.
+Pour un lancement conséquent, vérifier les réglages réellement exposés et une recommandation officielle actuelle adaptée à cette surface. Réutiliser une vérification récente pertinente ; actualiser après changement de disponibilité ou résultat remettant le choix en cause, sans recherche systématique par sous-tâche.
 
-Sources de départ, à ouvrir seulement pour ce besoin :
+Sources à consulter pour ce besoin seulement : [modèles de l'app](https://learn.chatgpt.com/docs/models?surface=app), [sélection des modèles](https://developers.openai.com/api/docs/guides/model-selection), [sous-agents](https://learn.chatgpt.com/docs/agent-configuration/subagents). Si inaccessibles, utiliser les capacités vérifiées et signaler la limite.
 
-- [Modèles dans ChatGPT Work et Codex](https://learn.chatgpt.com/docs/models?surface=app).
-- [Sélection des modèles](https://developers.openai.com/api/docs/guides/model-selection), à adapter à la surface réellement utilisée.
-- [Sous-agents dans Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents).
+Choisir modèle et effort selon ambiguïté, dépendances, conséquence d'erreur et facilité de contrôle : outil déterministe pour un calcul ou une transformation fiable ; modèle léger pour travail borné vérifiable ; polyvalent pour travail courant ; plus capable pour diagnostic ou arbitrage difficile ; capacités visuelles adaptées pour l'UI. Un manque de données ou de raccord demande d'abord le bon contexte, pas un modèle plus cher.
 
-Utiliser le skill de documentation officielle s'il est disponible et pertinent. Ne pas charger un catalogue entier quand quelques options suffisent. Les noms de modèles et recommandations vieillissent : ne pas figer une table de routage dans le goal. Noter date, sources, options disponibles et choix appliqué dans le document du projet. Si les sources sont inaccessibles, déclarer cette limite et utiliser les capacités vérifiées, sans inventer une recommandation à jour.
+Si le choix est incertain avant volume, éprouver un pilote et compter ses corrections. Appliquer les paramètres autorisés de l'outil ; pour une mission indépendante, choisir explicitement modèle et effort lorsque disponibles, avec le mode de contexte compatible. Ne pas modifier une configuration globale sans demande. Tracer brièvement choix, date et paramètres demandés ou hérités ; ne pas prétendre attester un modèle exécuté si l'outil ne l'expose pas.
 
-Choisir modèle **et effort de raisonnement** selon ambiguïté, difficulté, dépendances, contexte nécessaire, conséquence d'erreur et facilité de vérification :
+## Missions et intégration
 
-- Extraction bornée, classement ou transformation mécanique : modèle léger si le contrôle est fiable, ou outil déterministe lorsque plus approprié.
-- Travail courant bien cadré : modèle polyvalent avec effort proportionné.
-- Arbitrages difficiles, diagnostic transversal ou incertitude élevée : modèle plus capable dès le départ si cela évite des reprises coûteuses.
-- Lecture visuelle ou interaction avec des applications : privilégier les capacités adaptées et les outils disponibles.
+Le plafond effectif d'agents est une capacité, pas une cible. Déléguer des résultats indépendants ou une contre-expertise justifiée par le risque. Une petite vérification ne demande pas un agent. Un contexte neuf avec brief ciblé convient à une mission autonome ; hériter seulement si l'historique apporte plus que son coût.
 
-Tester un pilote représentatif avant un gros volume lorsque le choix est incertain. Comparer à qualité suffisante, en comptant corrections et contrôles. Augmenter les moyens pour un échec de capacité ; corriger d'abord un manque de contexte, une source inaccessible ou une mauvaise intégration. Ne pas produire de pourcentage d'économie sans mesure comparable.
+Le brief précise résultat, entrées, décisions, exclusions, interfaces, périmètre d'écriture et preuve attendue. Le retour fournit écarts, changements, preuves et limites, avec gros logs référencés. Le coordinateur accepte ou fait reprendre, puis intègre ; aucun rapport individuel ne prouve l'ensemble.
 
-Appliquer les réglages via les paramètres exposés et autorisés. Pour les sous-agents, sélectionner explicitement le modèle et l'effort adaptés lorsque l'outil le permet, plutôt que laisser hériter systématiquement le réglage du coordinateur. Respecter les contraintes de contexte associées à ce choix. Si changer le modèle principal nécessite une action dans l'interface, expliquer la recommandation ; ne pas prétendre l'avoir changé ni modifier la configuration générale sans demande.
+Réutiliser les agents compétents et réunir les missions trop dépendantes. Réduire, regrouper ou arrêter les branches redondantes lorsque leurs échanges coûtent plus que l'information nouvelle. Sérialiser les mutations communes, pas tous les travaux. Ne pas lancer exécutant, critique puis critique du critique par défaut.
 
-## Délégation proportionnée
-
-Le plafond d'agents est une capacité, pas un objectif. Vérifier le plafond effectif annoncé par les outils ; ne pas supposer que la valeur configurée ailleurs est active ici. Adapter le nombre de travailleurs aux branches indépendantes et à la capacité d'intégrer leurs résultats. Élargir si le travail le justifie, réduire ou regrouper si la coordination prend le dessus.
-
-Déléguer lorsqu'une mission indépendante, une lecture volumineuse, une compétence spécifique ou une contre-expertise utile justifie son contexte et son contrôle. Garder ensemble une petite tâche ou des étapes fortement dépendantes. Ne pas lancer systématiquement un exécutant, un critique et un critique du critique pour chaque détail.
-
-Chaque mission contient : objectif borné, contexte nécessaire, entrées accessibles, décisions déjà fixées, exclusions, interfaces ou fichiers concernés, résultat attendu et preuve de réussite. Le retour contient conclusions, sources ou changements, preuves et limites ; les gros logs restent dans un artefact référencé.
-
-Conserver une trace brève par mission dans le suivi existant : identifiant ou rôle, résultat attendu, modèle/effort/mode de contexte effectivement demandés à l'outil quand ces paramètres sont exposés, retour d'acceptation accessible et preuve obtenue. Distinguer paramètres demandés, hérités ou non exposés ; ne pas prétendre attester le modèle exécuté quand l'outil ne le montre pas. Pour une reprise ou réaffectation, noter l'écart visé et l'information nouvelle attendue, sans recopier tous les échanges.
-
-Privilégier un contexte neuf avec un brief suffisant pour une mission autonome. Hériter de l'historique seulement si sa valeur justifie sa taille et si le réglage du modèle le permet. Réutiliser un agent déjà compétent sur le sujet plutôt que multiplier les démarrages. Éviter la sous-délégation récursive sans besoin réel et périmètre contrôlé.
-
-Découper par résultat cohérent : par exemple un parcours d'import vérifiable, plutôt qu'un agent pour le bouton, un autre pour sa validation et un autre pour la sauvegarde interdépendante. Attribuer des responsabilités d'écriture distinctes ; coordonner ou séquencer les modifications des mêmes fichiers et données.
-
-Le coordinateur reste propriétaire de la cohérence globale et de la mémoire partagée. Il examine les rapports, vérifie les sorties et teste l'intégration. Des agents isolément satisfaits ne prouvent pas un parcours complet fonctionnel. Réunir des missions lorsque les échanges répétés, les contradictions ou les reprises indiquent une fragmentation excessive.
-
-Évaluer l'efficacité à partir des progrès et preuves produits par rapport à l'effort de coordination, pas du nombre d'agents occupés. Si les reprises n'apportent rien de nouveau, réduire le périmètre du diagnostic, réunir les responsabilités dépendantes ou changer de méthode avant de relancer. Utiliser les mesures de temps ou de consommation par mission si elles sont disponibles ; sinon garder cette limite visible et ne pas annoncer une allocation optimisée sur la seule foi des choix consignés.
-
-## Alléger le contexte
-
-Lire les sources et références à la demande, sans réinjecter tous les skills ni tous les logs. Garder les décisions et preuves utiles dans la mémoire du projet ; transmettre seulement les éléments nécessaires à chaque mission. Utiliser les outils directs pour les vérifications triviales. Rechercher et déléguer sans dupliquer les mêmes investigations.
-
-Réserver les revues indépendantes aux risques, incertitudes et interfaces qui les justifient. Donner une estimation avant une expérience coûteuse lorsque les données le permettent ; respecter un budget explicitement fixé, sans inventer de plafond à la place de l'utilisateur.
+Pendant une attente externe, employer l'outil d'attente adapté et son curseur si disponible ; éviter les snapshots répétés sans changement. Ne pas fabriquer des revues pour rester actif. Rapporter les mesures réellement accessibles ; sans mesure comparable, aucune économie chiffrée ni allocation « optimisée » n'est démontrée.

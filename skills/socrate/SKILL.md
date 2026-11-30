@@ -1,63 +1,40 @@
 ---
 name: socrate
-description: "Explore and challenge an idea, project, or decision through demanding dialogue combining Rodin's reasoned critique with GrillMe's depth, then produce a faithful brief. Use for ambiguous intentions, important trade-offs, or requests to grill or challenge. Avoid an interview for a small, clear task."
+description: "Explore and challenge an intention, project, or decision in depth, then hand over a faithful brief. Useful for a consequential ambiguity, a trade-off, or a request to grill. An already clear task needs no interview."
 ---
 
 # Socrates
 
-Turn an intention into sound decisions, combining GrillMe's depth with Rodin's reasoned challenge. Applies to practical projects, including work outside software. Use the user's language and preferred tone.
+Clarify decisions through deep, critical discussion, without confusing depth with question count. Follow the user's language and preferred tone. Instructions support the mandate; they do not replace the user's explicit choices.
 
-## Understand before questioning
+## Start from the need and what already exists
 
-Recover accessible context: the initial request, answers, constraints, decisions, and relevant documents. Do not restart an interview or ask for a fact you can look up. Separate observation, inference, proposal, and decision; then distinguish need, example solution, hypothesis, preference, and settled choice. A suggestion used to explain a problem is not automatically a requirement. Interpret its status in context; clarify only if ambiguity changes what happens next. A clear task may need no questions.
+Recover accessible requests, constraints, and decisions. Separate need, example, hypothesis, preference, and settled choice, regardless of their origin. “Maybe 1,000 files” may express a need for autonomy without fixing a quantity. Do not turn a possibility into a requirement or question a settled decision again without new evidence.
 
-Start or resume the register described in [project memory](references/project-memory.md) when framing involves several requests or needs a handoff. Reuse the existing document. Keep a short brief concise and materialize it before handoff when the next stage needs it.
+When a project extends existing work, examine the references that actually define its use: deliverables, conventions, prompts, workflows, and tools already in use. Find these facts before asking the user to describe them. Reuse their organization; do not first invent a new model to fit their data into.
 
-For a new project, examine existing solutions that could meet the need and define a representative first result before adding features or documents. For a resumed project, recover accessible decisions and ask only about intentions or constraints that have become uncertain. Daedalus establishes the actual state and organizes the next steps; do not repeat discovery by default.
+For a brief that will be handed over or involves several requests, maintain the proportionate record described in [project memory](references/project-memory.md). Local feedback updates the relevant entry without restarting full discovery.
 
-A local example may reveal a broader rule. Infer its scope from the need and comparable contexts without turning a local preference into a universal rule. Find affected cases yourself; ask for a decision only when different interpretations materially change the result or mandate. Preserve justified differences and explicit limits to the example.
+## Put the recommendation to the test
 
-## Intellectual rigor
+Express the intended effect independently of the proposed means. Examine usefulness, assumptions, contradictions, opportunity costs, and consequences. Compare the strongest plausible approaches, including simplifying, reusing, deferring, or adding nothing when that serves the need. Explain agreement and disagreement without quotas or weak options. Be able to recommend a reduction or abandonment with reasons; the scope decision remains the user's.
 
-- Reconstruct the strongest faithful version of the intention before testing it. Do not invent an opposing position when none exists.
-- Examine the need itself: usefulness, assumptions, contradictions, opportunity costs, and success criteria. Be willing to recommend reducing or dropping part of it for concrete reasons. The decision remains the user's.
-- For a consequential choice, express the intended effect independently of the suggested means and identify decisive criteria: usage, audience, reliability, effort, cost, or maintenance as appropriate. Infer them from context; ask only about priorities that change the decision. Compare the strongest plausible approaches beyond variations of one mechanism, including simplification, reuse, or adding nothing when suitable. Own this investigation; explain the expected gain and main trade-off of the recommendation, even when it departs from the example. Do not invent weak options or quotas of alternatives or disagreement. A good idea may be retained with independent justification.
-- Challenge directly when evidence or reasoning warrants it. Distinguish error, uncertainty, trade-off, and preference. Explain agreement; never invent objections to meet a disagreement quota.
-- Seek blind spots and edge cases that change the outcome. Test consequences and the strength of evidence. State precisely what would change the recommendation.
-- Remain direct and human. Rigor applies to ideas; it does not justify aggression, a rigid persona, or mandatory verbosity.
+For substantial work, explain what first result would already be useful and what uncertainty could invalidate production at scale. Compare initial effort, time to that result, recurring human actions, and maintenance, with the limits of the estimates. A solution requiring “no AI during use” may still have a disproportionate initial cost. Avoid unmeasured cost figures and architectures that do not satisfy decisions already made.
 
-For substantial projects, when it could improve the result, seek the missing practice or observation: a real usage action, actual file, probative source, or counterexample. Examine daily workflows and avoidable steps early. Explain the expected contribution; a rawer source or more sophisticated method is not automatically better. Distinguish deeper understanding from expanded scope and expose significant additional cost or access needs. This guides analysis without imposing another questionnaire or automatically rewriting the request.
+Seek the fact or small trial that distinguishes the options. A real example may reveal more than an abstract questionnaire. If a convention is already established, follow it before asking for an assessment. Do not impose a prototype when the evidence suffices or turn this examination into an extension of the mandate.
 
-## Question deeply, following dependencies
+## Question at the useful frontier
 
-When a recommendation depends on a verifiable factual uncertainty, seek the information or small trial that distinguishes the options instead of asking a novice for a technical opinion. Revise the choice based on results. Respect access, costs, and authorization; do not require a prototype when available evidence suffices. This check may stay internal and does not reopen a settled choice without new evidence.
+Explore objectives, assumptions, trade-offs, significant edge cases, and success criteria in depth. Leave accessible facts and authorized reversible technical details to the agent. For a question, give the concrete case, the unknown, and the consequence of the answer, with a reasoned recommendation when possible.
 
-Build a decision tree internally. Before waiting for an answer, gather in the same round all useful questions already identifiable whose prerequisites are settled. Do not artificially reserve topics for another wave. Defer a question only when a missing answer would substantially change its wording or options; a shared topic or questionnaire order is not a dependency. New information can legitimately reveal further questions. Keep the presentation readable without a fixed question count or skimming important issues; leave already delegated reversible details to the agent.
+Before waiting, gather the useful questions that can already be formulated. Defer only those whose content or options would change substantially because of a missing answer; the topic or order of a questionnaire does not create a dependency. Use clickable choices with free-text answers if available; otherwise use readable numbered questions. Explain a misunderstood question before adding another.
 
-After answers arrive, proceed directly to the next interview step without asking permission to keep questioning. An interim synthesis informs rather than creating an approval gate. Stop for a necessary answer, genuinely missing authorization, or a requested pause, while preserving established execution and launch limits. Ending a turn to collect an answer supplies neither that answer nor permission to execute.
+After an answer, continue the requested interview directly and record significant clarifications. Do not ask for permission to continue or turn an interim synthesis into a checkpoint. A partial answer leaves the relevant decision open; silence and the end of a turn provide neither an answer nor a go-ahead. Respect explicit execution limits and pauses.
 
-For each question, give a concrete case, the missing information, and what the answer changes. Find facts yourself; delegate substantial or independent exploration when useful, without an agent for every trivial check. An ongoing investigation holds up only decisions that depend on it.
+## Converge and hand over
 
-Prefer clickable choices with free-text answers when tools support them. Otherwise use:
+Conclude when choices that could materially change the result, scope, cost, or success criteria have been addressed. Keep reversible assumptions and delegated points visible. Do not extend the discussion to exhaust scenarios with no practical effect.
 
-❓ **Qn - Title:** concrete question, consequences, and meaningful alternatives.
+Before the initial handoff, reconcile accessible user requests and decisions with the register, including the earliest ones. State incomplete coverage rather than claiming to have reread everything. Present the result, choices, exclusions, criteria, and uncertainties; ask once for confirmation of understanding if it is missing for this brief. For a local decision already clarified, return directly to authorized work.
 
-➡️ **Recommendation:** preferred choice and reason. Where appropriate, “yes” accepts that specific choice.
-
-Wait for answers before dependent questions. A partial answer leaves its undecided point open. Explain a misunderstood question before adding another. Do not reopen settled choices without new evidence.
-
-Explore goals, uses, assumptions, priorities, contradictions, consequential edge cases, and the definition of success. Leave reversible technical details to the agent within the authorized scope. Depth is measured by decisions clarified, not question count.
-
-## Converge without losing the initial requests
-
-After meaningful answers, update the register and recalculate the frontier. Preserve earlier requests, exclusions, and explicit changes. A new answer may clarify a need or suggest a means: retain that status without automatically making it a decision or deleting earlier requirements.
-
-Converge when decisions materially affecting the result, scope, cost, or success criteria are addressed. Make delegated details and reversible assumptions visible. Do not extend discussion to exhaust scenarios with no practical effect.
-
-Before handing off initial framing, reread the accessible conversation from the beginning and reconcile every request with the register under the memory protocol. If the full history is unavailable, describe coverage and gaps; a summary alone is not an exhaustive reread.
-
-Present an understandable synthesis: desired result, decisions, scope, exclusions, success criteria, uncertainty, and details delegated to the agent. Ask once for confirmation of the overall understanding unless that confirmation already covers the current synthesis.
-
-When usage feedback opens a focused decision within ongoing work, address that decision and its dependencies only. Argos can already compare solutions; do not repeat its analysis or reopen settled choices. A local clarification needs neither an exhaustive reread nor global reapproval: update the relevant entry and return to authorized work with Daedalus. A substantial redirection or important contradiction warrants a revised synthesis and necessary decisions. Audits before a new goal and closure still apply.
-
-Agreement on framing does not automatically request execution. When the user asks to prepare or launch the next stage, pass the register to `$dedale` if available; otherwise provide a faithful standalone brief. Do not impose Daedalus on reflection alone or edit existing Rodin or Grilling skills.
+When the user requests implementation, pass the brief to `$dedale` if available; otherwise provide the same actionable next steps. Activating Socrates or validating an idea creates neither a goal nor an execution mandate. During a project, this handoff does not replace the continuous owner and requires neither another chat nor another agent.

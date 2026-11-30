@@ -1,50 +1,23 @@
-# Choose resources throughout the project
+# Choose resources by total cost
 
-Optimize the total cost of an accepted result: context, reasoning, tools, coordination, verification, and rework. Fewer tokens per call guarantee neither lower total cost nor shorter time. Subscription quotas cannot automatically be inferred from API pricing.
+Useful cost includes context, reasoning, tools, coordination, checks, and rework through to an accepted result. Neither price per call, agent count, nor test count suffices. Do not convert subscription quotas into API prices or assumed tokens.
 
-## Current models
+## Models and effort
 
-At each substantial new launch, check the models and settings actually exposed in the environment, then consult current official guidance for that surface. Reuse a recent same-session check when still relevant. Refresh after availability changes, significant releases, or results challenging the choice; do not browse again for every small subtask.
+For a substantial launch, verify the settings actually exposed and a current official recommendation suited to this surface. Reuse a relevant recent check; update it after a change in availability or a result calling the choice into question, without systematic research for each subtask.
 
-Starting sources, to open only for this need:
+Sources to consult for this need only: [app models](https://learn.chatgpt.com/docs/models?surface=app), [model selection](https://developers.openai.com/api/docs/guides/model-selection), [subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents). If inaccessible, use verified capabilities and state the limitation.
 
-- [Models in ChatGPT Work and Codex](https://learn.chatgpt.com/docs/models?surface=app).
-- [Model selection](https://developers.openai.com/api/docs/guides/model-selection), adapted to the actual surface.
-- [Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents).
+Choose model and effort according to ambiguity, dependencies, consequences of error, and ease of checking: a deterministic tool for a reliable calculation or transformation; a lightweight model for bounded, verifiable work; a general-purpose model for routine work; a more capable model for difficult diagnosis or trade-offs; suitable visual capabilities for UI. Missing data or an integration point first calls for the right context, not a more expensive model.
 
-Use the official documentation skill when available and relevant. Do not load an entire catalog for a few options. Model names and recommendations age: do not freeze a routing table into a goal. Record dates, sources, available options, and applied choices in project documentation. If sources are inaccessible, disclose that and use verified capabilities without inventing current guidance.
+If the choice is uncertain before scaling, test a pilot and count its corrections. Apply the tool's authorized parameters; for an independent mission, explicitly choose model and effort when available, with the compatible context mode. Do not change global configuration without a request. Briefly record the choice, date, and requested or inherited parameters; do not claim to attest to an executed model if the tool does not expose it.
 
-Select both **model and reasoning effort** based on ambiguity, difficulty, dependencies, necessary context, error consequences, and ease of verification:
+## Missions and integration
 
-- Bounded extraction, classification, or mechanical transformation: a lightweight model if checking is reliable, or a deterministic tool when better suited.
-- Clearly framed routine work: a general-purpose model with proportionate effort.
-- Difficult trade-offs, cross-cutting diagnosis, or high uncertainty: a stronger model from the start when this avoids expensive rework.
-- Visual reading or app interaction: prioritize suitable capabilities and available tools.
+The effective agent limit is capacity, not a target. Delegate independent results or a second opinion justified by risk. A small check does not need an agent. Fresh context with a focused brief suits an autonomous mission; inherit context only when the history adds more than it costs.
 
-When uncertain, test a representative pilot before processing at scale. Compare at sufficient quality, including fixes and checks. Increase resources for a capability failure; first fix missing context, inaccessible sources, or poor integration. Do not report percentage savings without comparable measurements.
+The brief specifies the result, inputs, decisions, exclusions, interfaces, writing scope, and expected evidence. The response provides gaps, changes, evidence, and limits, with large logs referenced. The coordinator accepts or requests rework, then integrates; no individual report proves the whole.
 
-Apply settings through exposed, authorized parameters. For subagents, explicitly select suitable models and effort when tools allow rather than always inheriting the coordinator's settings. Respect associated context constraints. If changing the main model needs UI action, explain the recommendation; do not claim to have changed it or edit global configuration without a request.
+Reuse capable agents and combine overly dependent missions. Reduce, consolidate, or stop redundant branches when their exchanges cost more than the new information. Serialize changes to shared resources, not all work. Do not launch an implementer, critic, then critic of the critic by default.
 
-## Proportionate delegation
-
-The agent limit is capacity, not a target. Check the effective limit reported by tools rather than assuming a configuration elsewhere applies. Match worker count to independent branches and integration capacity. Expand when warranted, reduce or combine when coordination dominates.
-
-Delegate when an independent mission, substantial reading, specialist capability, or useful second opinion justifies its context and review cost. Keep small tasks and strongly dependent steps together. Do not automatically launch an implementer, critic, and critic-of-the-critic for every detail.
-
-Each mission specifies a bounded objective, necessary context, accessible inputs, settled decisions, exclusions, interfaces or files, expected output, and success evidence. Returns include conclusions, sources or changes, evidence, and limits; reference large logs as artifacts.
-
-Keep a short per-mission trace in existing tracking: ID or role, expected result, model/effort/context mode actually requested when exposed, accessible acceptance response, and evidence. Distinguish requested, inherited, and unavailable settings; do not attest to an executed model when tools do not expose it. For rework or reassignment, record the gap targeted and new information expected without copying all exchanges.
-
-Prefer fresh context with a sufficient brief for autonomous work. Inherit history only when its value justifies its size and model settings permit it. Reuse an agent already familiar with the topic instead of multiplying starts. Avoid recursive subdelegation without a real need and controlled scope.
-
-Split by coherent result: for example, a verifiable import workflow rather than separate agents for its interdependent button, validation, and saving. Assign distinct write ownership; coordinate or sequence changes to shared files and data.
-
-The coordinator owns overall coherence and shared memory. Inspect reports, verify outputs, and test integration. Individually satisfied agents do not prove a complete working path. Combine missions when repeated exchanges, contradictions, or rework reveal excessive fragmentation.
-
-Judge effectiveness by progress and evidence relative to coordination effort, not busy-agent count. If rework yields no new information, narrow diagnosis, reunite dependent responsibilities, or change method before relaunching. Use available time or consumption measurements per mission; otherwise disclose the limit and do not claim optimized allocation based only on recorded choices.
-
-## Keep context lean
-
-Read sources and references on demand without reloading every skill or log. Preserve useful decisions and evidence in project memory; pass only mission-relevant information. Use direct tools for trivial checks. Research and delegate without duplicating investigations.
-
-Reserve independent reviews for meaningful risks, uncertainty, and interfaces. Estimate expensive experiments beforehand when data permits; honor explicitly set budgets without inventing one.
+During an external wait, use the appropriate waiting tool and its cursor if available; avoid repeated snapshots without change. Do not manufacture reviews to stay active. Report only measurements actually accessible; without comparable measurement, no quantified saving or “optimized” allocation is demonstrated.

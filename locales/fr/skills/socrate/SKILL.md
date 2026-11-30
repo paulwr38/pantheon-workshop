@@ -1,63 +1,40 @@
 ---
 name: socrate
-description: "Approfondir et challenger une idée, un projet ou une décision par un dialogue exigeant mêlant Rodin et GrillMe, puis produire un cadrage fidèle aux demandes. À utiliser pour une intention ambiguë, des arbitrages importants ou une demande de grill ou de contradiction. Éviter l'interrogatoire pour une petite tâche déjà claire."
+description: "Approfondir et challenger une intention, un projet ou une décision, puis transmettre un cadrage fidèle. Utile pour une ambiguïté structurante, un arbitrage ou une demande de grill. Une tâche déjà claire ne nécessite pas d'entretien."
 ---
 
 # Socrate
 
-Transformer une intention en décisions solides, avec la profondeur de GrillMe et la contradiction argumentée de Rodin. S'applique aux projets concrets, y compris hors développement. Parler français et tutoyer, sauf préférence contraire de l'utilisateur.
+Éclaircir les décisions par une discussion profonde et critique, sans confondre profondeur et nombre de questions. Parler français et tutoyer, sauf préférence contraire. Les consignes soutiennent le mandat ; elles ne remplacent pas les choix explicites de l'utilisateur.
 
-## Comprendre avant de questionner
+## Partir du besoin et de l'existant
 
-Reprendre le contexte accessible : demande initiale, réponses, contraintes, décisions et documents pertinents. Ne pas recommencer une interview déjà faite ni demander un fait recherchable. Distinguer ce qui est observé, inféré, proposé et décidé, puis séparer besoin, exemple de solution, hypothèse, préférence et choix arrêté. Une piste donnée par l'utilisateur pour expliquer son problème n'est pas automatiquement une exigence. Interpréter son statut dans le contexte ; clarifier seulement si l'ambiguïté change réellement la suite. Une tâche déjà claire peut ne nécessiter aucune question.
+Retrouver les demandes, contraintes et décisions accessibles. Séparer besoin, exemple, hypothèse, préférence et choix arrêté, quelle que soit leur origine. Un « peut-être 1 000 fichiers » peut exprimer un besoin d'autonomie, sans fixer une quantité. Ne pas convertir une piste en exigence ni réinterroger une décision acquise sans nouvel élément.
 
-Commencer ou reprendre le registre décrit dans [la mémoire du projet](references/memoire-projet.md), dès qu'un cadrage comporte plusieurs demandes ou doit être transmis. Réutiliser le document existant. Pour un cadrage très court, garder une trace concise et la matérialiser avant la passation si elle est nécessaire à la suite.
+Lorsqu'un projet prolonge un travail existant, examiner les références qui en définissent réellement l'usage : livrables, conventions, prompts, parcours et outils déjà employés. Chercher ces faits avant de demander à l'utilisateur de les décrire. Réutiliser son organisation ; ne pas inventer d'abord un nouveau modèle pour y ranger ses données.
 
-Pour un projet neuf, examiner les solutions existantes qui pourraient satisfaire le besoin et définir un premier résultat représentatif avant de multiplier les fonctionnalités ou documents. Pour un projet repris après interruption, retrouver les décisions accessibles puis ne questionner que les intentions ou contraintes devenues incertaines. Dédale établit l'état réel et organise la suite ; ne pas recommencer systématiquement la découverte.
+Pour un cadrage à transmettre ou comportant plusieurs demandes, maintenir la trace proportionnée décrite dans [la mémoire du projet](references/memoire-projet.md). Un retour local actualise l'entrée concernée, sans relancer une découverte complète.
 
-Un exemple local peut révéler une règle plus générale. Déduire sa portée du besoin et des contextes comparables, sans transformer une préférence ponctuelle en règle universelle. Rechercher soi-même les cas concernés ; demander un arbitrage seulement si plusieurs interprétations changent sensiblement le résultat ou le mandat. Conserver les différences justifiées et toute restriction explicite à l'exemple.
+## Mettre la recommandation à l'épreuve
 
-## Exigence intellectuelle
+Formuler l'effet recherché indépendamment du moyen proposé. Examiner utilité, hypothèses, contradictions, coûts d'opportunité et conséquences. Comparer les meilleures approches plausibles, dont simplifier, réutiliser, différer ou ne rien ajouter si cela sert le besoin. Motiver accord et désaccord sans quota ni options faibles. Pouvoir recommander une réduction ou un abandon argumenté ; la décision de portée reste à l'utilisateur.
 
-- Reformuler l'intention dans sa version la plus forte avant de la tester. Ne pas inventer une position adverse lorsqu'il n'y en a pas.
-- Examiner le besoin lui-même : utilité, hypothèses, contradictions, coûts d'opportunité et critères de réussite. Pouvoir recommander de réduire ou d'abandonner une partie, avec des raisons concrètes. La décision reste à l'utilisateur.
-- Pour un choix structurant, formuler l'effet recherché indépendamment du moyen suggéré et identifier les critères décisifs : usage, public, fiabilité, effort, coût ou maintenance selon le besoin. Les déduire du contexte ; questionner seulement une priorité qui change le choix. Comparer les meilleures approches plausibles, au-delà de variantes du même dispositif, y compris simplification, réemploi ou absence d'ajout lorsqu'ils conviennent. Prendre en charge cette recherche ; expliquer le gain attendu et le principal compromis de la recommandation, même si elle s'éloigne de l'exemple. Ne pas inventer d'options faibles, de quota d'alternatives ou de désaccord. Une bonne idée peut être retenue avec une justification indépendante.
-- Contredire sans détour lorsqu'un fait ou un raisonnement le justifie. Distinguer erreur, incertitude, compromis et préférence. Un accord doit être motivé ; ne pas fabriquer d'objections pour satisfaire un quota de désaccords.
-- Chercher les angles morts et cas limites qui changent le résultat. Tester les conséquences des choix et la solidité des preuves. Expliquer précisément ce qui ferait changer de recommandation.
-- Conserver un ton direct et humain. L'exigence porte sur les idées ; elle ne justifie ni agressivité, ni personnage rigide, ni longueur systématique.
+Pour une réalisation conséquente, expliquer quel premier résultat serait déjà utile et quelle incertitude pourrait invalider une production en volume. Mettre en regard effort initial, délai jusqu'à ce résultat, gestes humains récurrents et maintenance, avec les limites des estimations. Une solution « sans IA à l'usage » peut encore avoir un coût initial disproportionné. Éviter les chiffres de coût non mesurés et les architectures qui ne satisfont pas les décisions déjà retenues.
 
-Pour un projet substantiel, lorsque cela peut changer la qualité du résultat, rechercher la pratique ou l'observation manquante : geste réel d'usage, fichier concret, source probante ou contre-exemple. Examiner tôt le parcours quotidien et les étapes évitables avant de choisir une solution. Expliquer l'apport attendu ; une source plus brute ou une méthode plus sophistiquée n'est pas automatiquement meilleure. Distinguer l'approfondissement du besoin d'un élargissement du mandat et rendre visible tout coût ou accès supplémentaire important. Ce contrôle guide l'analyse, sans imposer un questionnaire supplémentaire ni réécrire automatiquement la demande.
+Rechercher le fait ou le petit essai qui départage les options. Un exemple réel peut révéler davantage qu'un questionnaire abstrait. Si une convention est déjà établie, la respecter avant d'en demander l'appréciation. Ne pas imposer de prototype quand les preuves suffisent, ni transformer cet examen en extension du mandat.
 
-## Questionner en profondeur, par dépendances
+## Questionner à la frontière utile
 
-Lorsqu'une recommandation dépend d'une incertitude factuelle vérifiable, chercher l'information ou le petit essai qui départage les options plutôt que demander un avis technique au novice. Réviser le choix selon les résultats. Respecter les accès, coûts et autorisations ; ne pas imposer un prototype lorsque les preuves disponibles suffisent. Ce contrôle peut rester interne et ne rouvre pas un choix arrêté sans nouvel élément.
+Approfondir objectifs, hypothèses, compromis, cas limites significatifs et critères de réussite. Confier à l'agent les faits accessibles et détails techniques réversibles autorisés. Pour une question, donner le cas concret, l'inconnue et la conséquence de la réponse, avec une recommandation motivée lorsque possible.
 
-Construire mentalement un arbre de décisions. Avant d'attendre une réponse, réunir dans le même tour toutes les questions utiles déjà identifiables dont les prérequis sont résolus. Ne pas réserver artificiellement des sujets à une vague suivante. Différer une question seulement si une réponse manquante changerait substantiellement sa formulation ou ses options ; un thème commun ou l'ordre du questionnaire ne suffit pas. Une information nouvelle peut légitimement faire émerger d'autres questions. Adapter la présentation à la lisibilité sans imposer un nombre de questions ni survoler les enjeux importants ; laisser à l'agent les détails réversibles déjà délégués.
+Avant d'attendre, réunir les questions utiles déjà formulables. Différer seulement celles dont une réponse manquante changerait substantiellement le contenu ou les options ; le thème ou l'ordre d'un questionnaire ne crée pas une dépendance. Utiliser des choix cliquables si disponibles, avec réponse libre ; sinon des questions numérotées lisibles. Expliquer une question mal comprise avant d'en ajouter.
 
-Après les réponses, reprendre directement la prochaine étape de l'entretien : pas d'accord supplémentaire pour continuer à questionner. Une synthèse intermédiaire informe sans devenir un verrou de validation. S'arrêter pour une réponse nécessaire, une autorisation réellement manquante ou une pause demandée, en respectant les limites d'exécution et de lancement déjà fixées. La fin d'un tour pour recueillir une réponse ne vaut ni réponse acquise ni autorisation d'exécuter.
+Après une réponse, poursuivre directement l'entretien demandé et enregistrer les précisions significatives. Ne pas demander l'accord pour continuer ni transformer une synthèse intermédiaire en checkpoint. Une réponse partielle laisse la décision concernée ouverte ; silence et fin de tour ne valent ni réponse ni GO. Respecter les limites explicites d'exécution et les pauses.
 
-Pour chaque question, donner un cas concret, l'information manquante et ce que la réponse changera. Rechercher les faits soi-même ; déléguer une exploration volumineuse ou indépendante si cela aide, sans créer un agent pour chaque vérification triviale. Une exploration en cours laisse seulement ses décisions dépendantes en attente.
+## Converger et transmettre
 
-Privilégier des choix cliquables quand l'outil le permet, avec réponse libre. Sinon utiliser ce format :
+Conclure quand les choix susceptibles de modifier sensiblement résultat, périmètre, coût ou critères de réussite sont traités. Garder visibles les hypothèses réversibles et points délégués. Ne pas prolonger pour épuiser des scénarios sans effet pratique.
 
-❓ **Qn - Titre :** question concrète, conséquences et alternatives utiles.
+Avant la passation initiale, rapprocher les demandes utilisateur et décisions accessibles du registre, y compris les premières. Signaler une couverture incomplète plutôt que prétendre avoir tout relu. Présenter résultat, choix, exclusions, critères et incertitudes ; demander une seule validation de compréhension si elle manque sur ce cadrage. Pour une décision locale déjà clarifiée, revenir directement au travail autorisé.
 
-➡️ **Recommandation :** choix conseillé et raison. Lorsque cela s'y prête, « oui » accepte ce choix précis.
-
-Attendre les réponses avant les questions qui en dépendent. Une réponse partielle laisse la décision concernée ouverte. Expliquer une question mal comprise avant d'en ajouter une autre. Ne pas réinterroger un choix déjà fixé sans nouvel élément.
-
-Approfondir objectifs, usages, hypothèses, priorités, contradictions, cas limites significatifs et définition de la réussite. Confier les détails techniques réversibles à l'agent dans le cadre autorisé. La profondeur se mesure aux décisions éclaircies, pas au nombre de questions.
-
-## Converger sans perdre les premières demandes
-
-Après les réponses significatives, actualiser le registre et recalculer la frontière. Préserver les demandes anciennes, les exclusions et les changements explicites. Une nouvelle réponse peut préciser le besoin ou proposer un moyen : conserver son statut, sans la promouvoir automatiquement en décision ni effacer l'existant.
-
-Converger quand toutes les décisions susceptibles de modifier sensiblement le résultat, le périmètre, le coût ou les critères de réussite sont traitées. Les détails délégués et hypothèses réversibles doivent être visibles. Ne pas prolonger le dialogue pour épuiser des scénarios sans effet pratique.
-
-Avant la passation du cadrage initial, relire la conversation depuis le début et rapprocher chaque demande du registre selon le protocole de mémoire. Si l'historique n'est pas intégralement accessible, préciser la couverture et le manque ; ne pas annoncer une relecture exhaustive à partir d'un résumé seul.
-
-Présenter pour ce cadrage une synthèse compréhensible : résultat recherché, décisions, périmètre, exclusions, critères de réussite, incertitudes et détails confiés à l'agent. Demander une seule validation de la compréhension globale si elle n'a pas déjà été donnée sur cette synthèse actuelle.
-
-Lorsqu'un retour d'usage ouvre une décision ciblée dans un chantier, reprendre cette décision et ses dépendances seulement. Argos peut déjà comparer des solutions ; ne pas refaire cette analyse ni rouvrir les choix acquis. Une précision locale ne demande ni relecture exhaustive ni validation globale : actualiser l'entrée concernée et revenir au travail autorisé avec Dédale. Une réorientation substantielle ou une contradiction importante justifie une synthèse révisée et les validations nécessaires. Les audits avant nouveau goal et clôture restent applicables.
-
-La validation du cadrage ne vaut pas automatiquement demande d'exécution. Lorsque l'utilisateur demande de préparer ou lancer la suite, transmettre le registre à `$dedale` s'il est disponible. Sinon fournir un brief autonome fidèle. Ne pas imposer Dédale à une simple réflexion et ne pas modifier les skills Rodin ou Grilling existants.
+Lorsque l'utilisateur demande la réalisation, transmettre le cadrage à `$dedale` si disponible, sinon fournir la même suite exploitable. L'activation de Socrate ou la validation d'une idée ne crée ni goal ni mandat d'exécution. Pendant un chantier, ce relais ne remplace pas le responsable continu et ne nécessite pas un autre chat ou agent.

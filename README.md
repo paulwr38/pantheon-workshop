@@ -13,13 +13,14 @@ Four complementary skills for rigorous discussion and practical delivery. Use th
 | Lead, integrate, and verify substantial work | [Daedalus](skills/dedale/SKILL.md) | `$dedale` |
 | Try a deliverable or work through usage feedback | [Argos](skills/argos/SKILL.md) | `$argos` |
 
-**Experimental v0.1.** Developed with Codex desktop on Windows. These instructions do not guarantee perfect autonomy, token savings, or complete recall. English translations have structural and semantic checks; broad effectiveness across projects and platforms remains unmeasured.
+**Experimental v0.2.** Developed with Codex desktop on Windows. Shorter instructions focus on decisions, useful delivery, and evidence. They do not guarantee perfect autonomy, token savings, or complete recall. English translations have structural and semantic checks; broad effectiveness across projects and platforms remains unmeasured.
 
 ## What this workshop is for
 
 - Distinguish a need, an example solution, and a confirmed decision.
 - Identify decisive criteria, compare credible alternatives, and justify both agreement and disagreement.
 - Use small checks to distinguish explanations, then verify the effect on the underlying need.
+- Discover existing conventions and contracts before bulk production; deliver a useful first slice before scaling.
 - Preserve initial requirements and update relevant live project documents.
 - Find other cases affected by a correction while preserving justified differences.
 - Compare authorized methods by total effort, including user actions; adapt models, agents, and checks without fixed model names, target agent counts, or automatic review chains.
@@ -76,11 +77,15 @@ When an uncertain usage choice would be costly to revise at scale, review a smal
 
 For small, clear requests, act directly. See [fictional examples](examples/workflows.md). The [scope rule](examples/scope-rule.md) can be voluntarily added to general instructions; installation does not add it automatically.
 
+Keep current decisions separate from historical records in project instructions. These skills reuse an active state and targeted sources instead of repeatedly loading a whole archive. Installation does not reorganize a project or repair its code: project-specific conventions, data contracts, and reusable checks belong in the project and its tools.
+
 ## Validation and limitations
 
 Both language editions receive structural and local-link checks. Synthetic exercises cover example/decision distinctions, focused feedback, coherent propagation, and preserved exceptions. Personal usage informed earlier revisions; no private transcripts or audit reports are distributed.
 
 This is not a comparative benchmark. Quality, time, and token gains require measurement on representative work. Updating documents is an agent responsibility when context and access are available, not a background synchronization service.
+
+The [v0.2 validation report](VALIDATION.md) describes an executed two-phase comparison with the previous edition and a control. All conditions completed the bounded task; the exercise does not establish superior performance or token savings.
 
 With Python 3.9+ and PyYAML installed, run:
 

@@ -1,25 +1,15 @@
-# Proportionate startup and resumption
-
-Establish a reliable first path or recover a project after interruption. Reuse conventions and documents; do not impose an architecture, framework, or Git process on every activity.
+# Starting and resuming
 
 ## New project
 
-Start from actual framing: need, constraints, confirmed decisions, candidates, and exclusions. If intention or a consequential choice is missing, revisit that point with Socrates. Consider existing solutions when they could avoid work or change viability; do not choose an architecture first and then justify building it.
+Recover the need, decisions, exclusions, and existing solutions. Do not first choose an architecture to justify building it. Define a first increment that proves the useful action; examine shared dependencies before building on them. Defer choices with no effect on that increment while retaining the remaining requests.
 
-Define a representative first realization of the useful workflow with success evidence. Prepare the necessary tools and environment; defer choices that do not yet affect the next steps. Match research, documentation, and reviews to uncertainty and risk without imposing the full method on small projects.
+If a consequential trade-off is missing, Socrates helps clarify it. A validated idea authorizes neither an unrequested goal, a purchase, nor publication. An accessible excerpt may already allow Argos feedback before installation.
 
-Briefly explain the initial result and delegated technical decisions. Honor the existing mandate; framing alone does not authorize deployment, purchase, or an unrequested goal. Arrange Argos feedback when the result is actually accessible.
+## Dormant project
 
-## Dormant project or uncertain resumption
+Compare current state with files, the active version, unintegrated changes, and useful evidence. Check branch and revision if Git exists; otherwise use available artifacts. An old delivery is not fresh evidence. Do not requalify everything out of habit.
 
-Separate two questions: what is the actual current state, and is the objective still what the user wants?
+Distinguish technical state from the current objective. Reuse explicit human decisions; question only priorities that have become uncertain. Do not modernize the stack or design because time has passed. If documents diverge, reconstruct the reliable minimum, name the gap, and preserve the work.
 
-Confront technical notes with files, the active deliverable, relevant dependencies, and evidence. With Git, check branch, revision, and local changes; without it, establish version through available artifacts. Preserve unintegrated work. Verify a central function or representative property using available tools without repeating everything by habit.
-
-The user's latest explicit decisions govern the target. An old plan alone does not establish current intentions. Ask only about priorities or constraints that became uncertain; do not make the user redescribe accessible context. Do not arbitrarily modernize the stack, design, or features merely because time passed.
-
-If resumption documents are missing or contradictory, reconstruct minimum state while distinguishing facts, assumptions, and gaps. Report relevant discrepancies rather than inventing continuity. Unknown work is not automatically complete or abandoned.
-
-Give a short update: usable result, incomplete or unverified work, important changes since the last reliable state, genuine blocking questions, and the first recommended action. Resume under a clear existing mandate; ask for a decision on substantial redirection. Continue a compatible goal when available instead of recreating it by habit.
-
-Update existing memory with evidenced state and next action. Old reports are leads, not fresh proof. Argos supports useful human observation, Socrates clarifies uncertain intent, and Daedalus retains delivery ownership.
+State what is usable, what is not, the decisive dependency, and the next action. Resume the clear mandate and a compatible goal without another launch ritual. Update existing tracking; another role or chat does not automatically hold this memory.

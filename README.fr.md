@@ -8,7 +8,7 @@ Cette édition conserve les instructions françaises. Installer les dossiers de 
 
 Quatre skills en français pour examiner une idée, cadrer un projet, conduire sa réalisation et éprouver le résultat.
 
-**Version 0.1 expérimentale.** Conçue et exercée avec Codex desktop sous Windows. Les instructions peuvent aider ; elles ne garantissent ni autonomie parfaite, ni économie de tokens, ni absence d'oubli.
+**Version 0.2 expérimentale.** Conçue et exercée avec Codex desktop sous Windows. Les instructions raccourcies se concentrent sur les décisions, la livraison utile et les preuves ; elles ne garantissent ni autonomie parfaite, ni économie de tokens, ni absence d'oubli.
 
 | Besoin | Skill |
 | --- | --- |
@@ -22,6 +22,7 @@ Quatre skills en français pour examiner une idée, cadrer un projet, conduire s
 - Distinguer un besoin, un exemple de solution et une décision confirmée.
 - Identifier les critères décisifs, comparer de vraies alternatives et motiver autant l'accord que le désaccord.
 - Choisir de petits contrôles pour départager les explications, puis vérifier l'effet sur le besoin.
+- Retrouver conventions et contrats existants avant production en volume ; livrer une première tranche utile avant d'élargir.
 - Préserver les demandes initiales et tenir à jour les documents vivants utiles.
 - Rechercher les autres cas concernés par une correction, tout en conservant les différences justifiées.
 - Comparer les moyens autorisés selon l'effort total, y compris les gestes utilisateur ; adapter modèles, agents et contrôles sans plafond d'agents à atteindre ni revue systématique.
@@ -58,11 +59,15 @@ Lorsqu'un choix d'usage incertain coûterait cher à reprendre après générali
 
 Pour une petite demande déjà claire, agir directement. Voir les [exemples](locales/fr/examples/parcours.md). Le [réflexe de portée](locales/fr/examples/instruction-portee.md) peut être repris volontairement dans vos instructions générales ; l'installation ne l'ajoute pas à votre insu.
 
+Séparer décisions actuelles et historique dans les instructions de projet. Les skills réutilisent un état actif et des sources ciblées plutôt que recharger une archive entière. L'installation ne réorganise pas un projet et ne corrige pas son code : conventions propres, contrats de données et contrôles réutilisables appartiennent au projet et à ses outils.
+
 ## Validation et limites
 
 Les quatre packages ont une validation structurelle. Des scénarios synthétiques exercent notamment la distinction exemple/décision, les retours locaux, la cohérence des corrections et la préservation d'exceptions. Des usages personnels ont guidé les révisions ; aucun transcript ni rapport privé n'est distribué.
 
 Ce dépôt n'est pas un benchmark comparatif. Les gains de qualité, temps ou tokens restent à mesurer sur des tâches représentatives. La mise à jour documentaire est une obligation de travail quand l'agent dispose du contexte et des accès, pas un service d'arrière-plan.
+
+Le [bilan de validation 0.2](VALIDATION.fr.md) décrit une comparaison exécutée en deux phases avec l'édition précédente et un témoin. Toutes les conditions ont terminé la tâche bornée ; cet essai ne démontre ni supériorité ni économie de tokens.
 
 Pour vérifier le paquet : installer Python et PyYAML, puis lancer `python scripts/validate_skills.py`. La CI effectue les mêmes contrôles de structure et de liens locaux ; elle ne mesure pas le jugement des skills.
 

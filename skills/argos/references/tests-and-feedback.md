@@ -1,43 +1,25 @@
-# Choose the trial and retain what it teaches
+# Choose a useful trial
 
-Adapt to the deliverable, human need, and missing evidence. A useful trial may be one action. The modes below guide the agent internally; they are not another questionnaire.
+Read only the mode needed. An observation may take one action; no form or separate report is required.
 
-## Verify expected behavior
+## Expected functioning
 
-Use for a specific promise: usable export, correctly linked table, or a change surviving reopening. First check what the agent can automate or access. Then provide a concrete instruction letting the user observe the remaining result without technical diagnosis.
+First check accessible technical facts. Then give the concrete action and the remaining human effect to observe. Prepare a copy and restoration if needed. Success covers only the version and properties tested, not the whole requirement.
 
-Example: “Open the current document from the app, change one word in the test copy, and save. Tell me whether that word appears in the preview and whether you understand the displayed state.” The agent owns conversion evidence; understanding the state belongs to the usage trial.
+## Spontaneous understanding
 
-Do not declare an entire requirement satisfied after one successful example. Check important boundaries with suitable tools without making the user repeat every technical test.
+Give an objective without immediately revealing the path: “find the comparison from your note.” Observe where the person looks and help as soon as they want. Record assistance; subsequent guided work no longer proves intuitiveness. An account or screenshot may suffice without repeating the whole session.
 
-## Observe spontaneous understanding
+## Feedback already provided
 
-Use to learn whether an action is discoverable or a workflow understandable. Give an objective without immediately naming the control that reveals the solution: “Find the comparison table from your notes” rather than listing each click.
+Start from the attempted objective, observation, and consequence. Verify accessible facts before asking for clarification. A proposed solution remains a candidate; compare the means if that changes the correction, then act within the mandate. Preserve explicit preferences and decisions.
 
-Invite the person to describe apparent options and blockers. Do not suggest the interface is clear or confusing before observation. Help when asked; do not prolong difficulty for the protocol. Record assistance and distinguish independent success from assisted success. Revealing the path turns subsequent work into a guided check.
+## Organization or content before scaling
 
-No screen recording is required to proceed. Interpret stories, images, and partial recollections cautiously; identify missing evidence instead of replaying the whole session.
+Test the criterion that could invalidate the series, with real examples and a credible alternative within authorized choices. For individual notes already decided on, show boundaries and necessary information, with relationships, an overview, or a comparison where expected and useful for the task. Check that every concept and its relevant relationships can be found; more notes do not mean more usefulness.
 
-## Understand feedback already given
+For a table or conversion, check the intended comparison and the information, links, or media to preserve. Not every list needs a table; project conventions are not universal. If usage cannot yet be tested, retain the uncertainty rather than inventing validation.
 
-Start with available comments: “I tried it,” “I cannot find it,” “that is not what I expected,” or a suggestion. Identify the attempted objective, observed result, and consequence. Find accessible facts in files or the app. Ask for clarification only when it distinguishes explanations changing the next steps.
+## Record
 
-For example, “maybe a searchable list so the answers are not visible” contains both an objective and a candidate means. Compare relevant approaches and recommend based on the objective; preserve explicitly chosen formats. For criticism of a text's clarity, inspect the passage and intended understanding instead of inventing a technical failure.
-
-## Test a choice before scaling it
-
-When an uncertain usage assumption commits substantial production effort, choose a small example that exposes its effect and compare it with the strongest credible alternative. Start from the actual task: finding, understanding, comparing, editing, or reviewing. An excerpt or mockup may suffice before installation. Otherwise, retain the uncertainty until a useful trial is possible; do not simulate usage evidence.
-
-For example, when the user has chosen individual notes, show how a few concepts become linked notes and an overview. Check that each makes sense on its own and their relationships remain discoverable. Compare ways of splitting content that respect this choice, without reopening the preference or treating more notes as the objective. For a table, examine whether its form actually supports comparison and whether conversion preserves necessary information, links, and media; not every list needs a table.
-
-Feedback concerns the uncertain principle and its concrete consequences. It approves neither all content nor application. Reuse the established decision for equivalent cases; raise only differences that materially change the trade-off. When the choice is clear and sufficiently supported, proceed without another compulsory trial.
-
-## Proportionate trace
-
-Add observations to the relevant reference entry or existing trial log. Create lightweight tracking in the authorized folder only when resumption requires it and none exists. The project owner retains control of shared documentation.
-
-Keep what is useful: version and trial context, attempted objective, observation or short quotation, expectation and its source, assistance, available evidence, consequence, and next action. Separate observation, proposed diagnosis, and decision. Link or identify an existing requirement rather than copying it.
-
-Possible states: observed without help, observed with help, discrepancy observed, blocked trial, not performed, or unverified. Ignored tests, missing answers, and agreement on a suggestion are not successes. A correction states what will be rechecked; an untried change is not validated.
-
-Pass a brief synthesis: established facts, useful uncertainty, open choices, and the next fix or trial. Detailed traces remain available for resumption. A small comment requires no new full plan, recording, agent, or review document.
+In existing tracking, retain context/version, observation, expectation, any assistance, evidence, and consequence. Distinguish spontaneous observation, guided observation, discrepancy, a trial not performed, or an unverified trial. Agreement in principle does not adopt all content. After correction, repeat only the affected check and report impacts to the owner without new full framing.
