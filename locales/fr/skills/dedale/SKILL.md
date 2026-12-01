@@ -21,7 +21,7 @@ Découper en résultats cohérents avec leurs dépendances réelles. Repérer t�
 
 Sérialiser les mutations communes sans lier artificiellement toutes les livraisons à un même calendrier. Quand une branche attend, comparer une tranche livrable à l'attente de l'ensemble, en conservant les exigences restantes. Geler les entrées d'une qualification importante ; une correction éditoriale ne doit pas faire rejouer indéfiniment une livraison logicielle indépendante.
 
-Choisir modèles, efforts et agents selon [les moyens disponibles](references/modeles-et-agents.md). Donner des missions complètes avec résultat attendu, contraintes, interfaces, périmètre d'écriture et preuve utile. Réutiliser les agents compétents ; regrouper ceux dont les échanges ou reprises montrent une fragmentation excessive. Une revue indépendante doit examiner un risque réel et apporter une information exploitable, sans chaîne automatique de critiques.
+Garder par défaut un seul responsable dans le chat du mandat. Déléguer seulement une mission indépendante dont l'apport justifie coordination et attente, avec résultat, contraintes, interfaces, périmètre d'écriture et preuve attendue. Un autre chat n'est pas requis pour un autre sujet ; après un refus de relais, adapter l'organisation sans le reproposer par réflexe. Choisir les moyens selon [les capacités disponibles](references/modeles-et-agents.md), réutiliser les agents utiles et regrouper les travaux dépendants. Aucune chaîne automatique de critiques.
 
 ## Piloter par preuves qui changent une décision
 

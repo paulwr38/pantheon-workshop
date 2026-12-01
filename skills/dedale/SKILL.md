@@ -21,7 +21,7 @@ Divide work into coherent results with their real dependencies. Identify shared 
 
 Serialize changes to shared resources without artificially tying all deliveries to the same schedule. When a branch is waiting, compare a deliverable increment with waiting for the whole, while retaining the remaining requirements. Freeze the inputs for substantial qualification; an editorial correction must not cause an independent software delivery to be rerun indefinitely.
 
-Choose models, effort, and agents according to [available resources](references/models-and-agents.md). Give complete missions with the expected result, constraints, interfaces, writing scope, and useful evidence. Reuse capable agents; consolidate those whose exchanges or rework show excessive fragmentation. An independent review must examine a real risk and add actionable information, without an automatic chain of critiques.
+By default, keep one owner in the chat holding the mandate. Delegate only an independent mission whose value justifies coordination and waiting, with the result, constraints, interfaces, writing scope, and expected evidence. A different topic does not require another chat; after a handoff is declined, adapt the organization instead of proposing it again by reflex. Choose resources using [available capabilities](references/models-and-agents.md), reuse useful agents, and consolidate dependent work. No automatic chain of critiques.
 
 ## Lead through evidence that changes a decision
 

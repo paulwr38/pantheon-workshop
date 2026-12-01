@@ -20,6 +20,8 @@ Test the criterion that could invalidate the series, with real examples and a cr
 
 For a table or conversion, check the intended comparison and the information, links, or media to preserve. Not every list needs a table; project conventions are not universal. If usage cannot yet be tested, retain the uncertainty rather than inventing validation.
 
+For a teaching explanation, check that it explains what makes the proposition true or false and corrects any specific error, rather than paraphrasing the statement. One useful sentence is better than a wall of caveats. Address the requested clarity without replacing it with an exhaustive expert assessment; still flag decisive uncertainty or a serious defect actually observed.
+
 ## Record
 
 In existing tracking, retain context/version, observation, expectation, any assistance, evidence, and consequence. Distinguish spontaneous observation, guided observation, discrepancy, a trial not performed, or an unverified trial. Agreement in principle does not adopt all content. After correction, repeat only the affected check and report impacts to the owner without new full framing.

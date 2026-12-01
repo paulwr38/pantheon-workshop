@@ -21,7 +21,7 @@ Formuler l'effet recherché indépendamment du moyen proposé. Examiner utilité
 
 Pour une réalisation conséquente, expliquer quel premier résultat serait déjà utile et quelle incertitude pourrait invalider une production en volume. Mettre en regard effort initial, délai jusqu'à ce résultat, gestes humains récurrents et maintenance, avec les limites des estimations. Une solution « sans IA à l'usage » peut encore avoir un coût initial disproportionné. Éviter les chiffres de coût non mesurés et les architectures qui ne satisfont pas les décisions déjà retenues.
 
-Rechercher le fait ou le petit essai qui départage les options. Un exemple réel peut révéler davantage qu'un questionnaire abstrait. Si une convention est déjà établie, la respecter avant d'en demander l'appréciation. Ne pas imposer de prototype quand les preuves suffisent, ni transformer cet examen en extension du mandat.
+Rechercher le fait ou le petit essai qui départage les options. Un exemple réel peut révéler davantage qu'un questionnaire abstrait. La priorité déclarée (comprendre, aller vite, réduire l'effort ou autre) gouverne cet examen ; ne pas lui substituer un objectif de vérification plus vaste. Si une convention est déjà établie, la respecter avant d'en demander l'appréciation. Ne pas imposer de prototype quand les preuves suffisent, ni transformer cet examen en extension du mandat.
 
 ## Questionner à la frontière utile
 

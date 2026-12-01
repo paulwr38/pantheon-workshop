@@ -20,6 +20,8 @@ Partir de l'objectif tenté, du constat et de sa conséquence. Vérifier les fai
 
 Pour un tableau ou une conversion, contrôler la comparaison recherchée et les informations, liens ou médias à préserver. Toute liste ne demande pas un tableau ; les conventions du projet ne sont pas universelles. Si l'usage ne peut pas encore être éprouvé, conserver l'incertitude plutôt qu'inventer une validation.
 
+Pour une justification pédagogique, vérifier qu'elle explique le point qui rend la proposition vraie ou fausse, et corrige précisément l'erreur éventuelle, plutôt que paraphraser le libellé. Une phrase utile vaut mieux qu'un pavé de réserves. Traiter la clarté demandée sans la remplacer par une expertise exhaustive ; signaler néanmoins une incertitude décisive ou un défaut grave constaté.
+
 ## Trace
 
 Dans le suivi existant, retenir contexte/version, observation, attente, aide éventuelle, preuve et conséquence. Distinguer constat spontané, guidé, écart, essai non effectué ou non vérifié. Un accord sur le principe n'adopte pas tous les contenus. Après correction, reprendre le seul contrôle affecté et signaler les impacts au responsable, sans nouveau cadrage complet.

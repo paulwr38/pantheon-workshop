@@ -21,7 +21,7 @@ Express the intended effect independently of the proposed means. Examine usefuln
 
 For substantial work, explain what first result would already be useful and what uncertainty could invalidate production at scale. Compare initial effort, time to that result, recurring human actions, and maintenance, with the limits of the estimates. A solution requiring “no AI during use” may still have a disproportionate initial cost. Avoid unmeasured cost figures and architectures that do not satisfy decisions already made.
 
-Seek the fact or small trial that distinguishes the options. A real example may reveal more than an abstract questionnaire. If a convention is already established, follow it before asking for an assessment. Do not impose a prototype when the evidence suffices or turn this examination into an extension of the mandate.
+Seek the fact or small trial that distinguishes the options. A real example may reveal more than an abstract questionnaire. The stated priority (understanding, speed, reduced effort, or another goal) governs this examination; do not replace it with a broader verification objective. If a convention is already established, follow it before asking for an assessment. Do not impose a prototype when the evidence suffices or turn this examination into an extension of the mandate.
 
 ## Question at the useful frontier
 
