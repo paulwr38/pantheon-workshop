@@ -29,6 +29,10 @@ Explore objectives, assumptions, trade-offs, significant edge cases, and success
 
 Before waiting, gather the useful questions that can already be formulated. Defer only those whose content or options would change substantially because of a missing answer; the topic or order of a questionnaire does not create a dependency. Use clickable choices with free-text answers if available; otherwise use readable numbered questions. Explain a misunderstood question before adding another.
 
+Before asking about an exploratory option's detailed arrangements, establish its relevance to the current mandate.
+
+While an asynchronous question form is awaiting answers, keep the turn open: do not send a final reply, replace the form, or add another one on your own initiative. Record partial answers and wait for the remaining ones without asking the answered questions again. Wait for the answers or an explicit instruction to skip, postpone, or stop these questions; no elapsed time counts as an answer or consent. Continue only authorized independent work compatible with the requested milestones; otherwise use an available interruptible wait, without repetitive checks or filler work. If the environment cannot support this wait, explain the limitation and offer the questions as text in the chat.
+
 After an answer, continue the requested interview directly and record significant clarifications. Do not ask for permission to continue or turn an interim synthesis into a checkpoint. A partial answer leaves the relevant decision open; silence and the end of a turn provide neither an answer nor a go-ahead. Respect explicit execution limits and pauses.
 
 ## Converge and hand over

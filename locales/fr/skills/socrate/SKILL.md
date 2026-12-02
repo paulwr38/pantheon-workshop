@@ -29,6 +29,10 @@ Approfondir objectifs, hypothèses, compromis, cas limites significatifs et crit
 
 Avant d'attendre, réunir les questions utiles déjà formulables. Différer seulement celles dont une réponse manquante changerait substantiellement le contenu ou les options ; le thème ou l'ordre d'un questionnaire ne crée pas une dépendance. Utiliser des choix cliquables si disponibles, avec réponse libre ; sinon des questions numérotées lisibles. Expliquer une question mal comprise avant d'en ajouter.
 
+Avant de questionner sur les modalités détaillées d'une option exploratoire, établir sa pertinence pour le mandat actuel.
+
+Tant qu'un formulaire asynchrone attend des réponses, garder le tour ouvert : ne pas envoyer de message final ni remplacer le formulaire ou en ajouter un autre de sa propre initiative. Enregistrer les réponses partielles et attendre les autres sans les redemander. Attendre les réponses ou une instruction explicite de passer, reporter ou arrêter ces questions ; aucun délai ne vaut réponse ou consentement. Continuer seulement les travaux indépendants autorisés et compatibles avec les jalons demandés ; sinon utiliser une attente interruptible disponible, sans vérifications répétitives ni travail de remplissage. Si l'environnement ne permet pas cette attente, l'expliquer et proposer les questions en texte dans le chat.
+
 Après une réponse, poursuivre directement l'entretien demandé et enregistrer les précisions significatives. Ne pas demander l'accord pour continuer ni transformer une synthèse intermédiaire en checkpoint. Une réponse partielle laisse la décision concernée ouverte ; silence et fin de tour ne valent ni réponse ni GO. Respecter les limites explicites d'exécution et les pauses.
 
 ## Converger et transmettre

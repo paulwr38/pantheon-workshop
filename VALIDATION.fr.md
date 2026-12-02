@@ -21,3 +21,9 @@ Les données et retours étaient fictifs. Aucun retour externe ChatGPT Web, essa
 ## Contrôles structurels
 
 `python scripts/validate_skills.py` vérifie les huit packages, métadonnées, liens locaux et copies mémoire. La validation officielle des skills vérifie aussi les packages français modifiés. Ces contrôles ne mesurent pas le jugement. La CI exécute seulement la validation structurelle ; elle ne rejoue pas la comparaison d'agents. Transcripts, audits privés, réglages personnels et espaces d'expérimentation ne sont pas distribués.
+
+## Révision des questions interactives, 2 décembre 2026
+
+Les quatre rôles préservent désormais explicitement le formulaire asynchrone en attente et gardent le tour ouvert, y compris après des réponses partielles, sans assimiler un délai à un consentement. L'attente utilise un mécanisme interruptible disponible ; les travaux indépendants respectent les limites de jalons de l'utilisateur. Socrate vérifie aussi la pertinence d'une option exploratoire avant d'en demander les modalités détaillées.
+
+Cette correction ciblée suit une fermeture prématurée observée, puis des attentes réussies avec réponses partielles. Rodin et Argos ont examiné l'incident et les consignes révisées. La validation structurelle porte sur les huit packages ; aucun nouvel essai de l'interface cliente ni comparaison comportementale contrôlée n'a été exécuté pour ce correctif. Ces consignes ne garantissent pas le comportement du client et ne récupèrent pas un brouillon déjà perdu.

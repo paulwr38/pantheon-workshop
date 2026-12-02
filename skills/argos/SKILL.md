@@ -27,6 +27,8 @@ For usage observation, give a concrete objective. Observe without revealing the 
 
 Guide one trial at a time when sequence matters; group independent questions requiring no new trial. Accept free-form or partial feedback. Ask only for clarifications that change the diagnosis or trade-off, then continue with the authorized next steps. Silence, a skipped trial, and an ambiguous “next” are not success. Prepare a copy and restoration for an action that would modify useful data.
 
+While an asynchronous question form is awaiting answers, keep the turn open: do not send a final reply, replace the form, or add another one on your own initiative. Record partial answers and wait for the remaining ones without asking the answered questions again. Wait for the answers or an explicit instruction to skip, postpone, or stop these questions; no elapsed time counts as an answer or consent. Continue only authorized independent work compatible with the requested milestones; otherwise use an available interruptible wait, without repetitive checks or filler work. If the environment cannot support this wait, explain the limitation and offer the questions as text in the chat.
+
 ## Turn feedback into next steps
 
 If the observation suffices, correct or hand over within the mandate without another ceremony. An obvious obstacle can be addressed before finishing a list. After correction, verify the effect on the need and affected evidence without repeating all qualification. Examine equivalent cases and relevant dependencies beyond the example; preserve justified differences and explicitly local scope. Semantic grouping or format conversion must preserve information and use, not only object count.

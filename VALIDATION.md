@@ -21,3 +21,9 @@ The inputs and usage feedback were fictional. No external ChatGPT Web response, 
 ## Structural checks
 
 `python scripts/validate_skills.py` checks the eight language packages, metadata, local links, and matching memory copies. Official skill validation also checks the changed French packages. These checks do not measure judgment. CI runs structural validation only; it does not rerun the agent comparison. Private chat transcripts, audit reports, personal settings, and experiment workspaces are not distributed.
+
+## Interactive-question revision, 2 December 2026
+
+All four roles now explicitly preserve an outstanding asynchronous question form and keep the turn open, including after partial answers, without a timeout being treated as consent. Waiting uses an available interruptible mechanism; independent work remains subject to the user's milestone limits. Socrates also checks an exploratory option's relevance before asking about its detailed arrangements.
+
+This focused revision follows an observed premature closure and later successful waits with partial replies. Rodin and Argos reviewed the incident and the revised instructions. Structural validation covers the eight language packages; no new client-UI trial or controlled behavioral comparison was run for this patch. These instructions do not guarantee client behavior or recover an already lost draft.
