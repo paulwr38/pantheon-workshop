@@ -13,7 +13,9 @@ Four complementary skills for rigorous discussion and practical delivery. Use th
 | Lead, integrate, and verify substantial work | [Daedalus](skills/dedale/SKILL.md) | `$dedale` |
 | Try a deliverable or work through usage feedback | [Argos](skills/argos/SKILL.md) | `$argos` |
 
-**Experimental v0.2.** Developed with Codex desktop on Windows. Shorter instructions focus on decisions, useful delivery, and evidence. They do not guarantee perfect autonomy, token savings, or complete recall. English translations have structural and semantic checks; broad effectiveness across projects and platforms remains unmeasured.
+**Experimental v0.3.** Socrates explores distinct approaches, challenges its preference and returns to open decisions after each answer. Rodin remains available for a one-off opinion. Argos investigates differences between first use and returning sessions. Daedalus prioritizes integration when work accumulates and drops repeated checks that cannot affect a decision.
+
+Use these [behavioral trials](examples/interview-trials.md) to compare editions. Historical v0.2 results establish no gain for this revision.
 
 ## What this workshop is for
 
@@ -69,9 +71,9 @@ Open a new chat to check discovery. Invoke skills explicitly using the IDs above
 
 “$socrate, help me frame this project” can lead to “$dedale, implement the agreed brief.” Daedalus then retains delivery ownership. Argos handles useful trials and feedback; Socrates returns for consequential unresolved decisions. Rodin can work separately. Handoffs do not require separate chats or agents.
 
-A native goal is optional and created only on explicit request. Without that tool, Daedalus maintains documentary state and explains the limitation. Model selection, subagents, source access, and UI inspection depend on exposed tools and permissions. The skills cannot add missing capabilities or override authorization.
+At the start of long-running work, Daedalus offers goal creation once when useful and possible. “Create the goal and continue” is an explicit request. Socrates interviews work without a native goal. Without that tool, Daedalus maintains documentary state and explains the limitation. Model selection, subagents, source access, and UI inspection depend on exposed tools and permissions. The skills cannot add missing capabilities or override authorization.
 
-Interviews group independent questions rather than requesting permission to continue after every answer. Usage trials stay sequential when observation requires it. Real dependencies, unanswered decisions, and explicit launch limits still apply.
+Socrates asks direction-setting questions individually and groups independent details in small batches. Each question includes a reasoned recommendation. The interview continues without asking permission after each answer. Usage trials stay sequential when observation requires it. Real dependencies, unanswered decisions, and explicit launch limits still apply.
 
 When an uncertain usage choice would be costly to revise at scale, review a small concrete example early while independent work continues. Otherwise, proceed without a routine checkpoint. Provisional feedback remains separate from final validation and authorization. A blocked operation does not stop unrelated authorized work, and verification claims stay limited to actual coverage.
 

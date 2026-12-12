@@ -15,6 +15,8 @@ Identify the decisive assumption, the evidence supporting it, and what could inv
 
 Compare the strongest competing arguments, including those contradicting the agent's solution. A false choice may exclude a simpler approach or another framing. Do not invent opposition, a third way, or a quota of alternatives. Useful criticism explains which decision it changes and why; it may also conclude that the proposal holds up.
 
+When an idea serves as an example, set aside the proposed solution. What other mechanism could achieve the intended effect? Look for a case where the result looks good for the wrong reason. Compare approaches on that same situation and say what distinguishes them. If Socrates is already doing this, contribute only the missing angle. For a one-off opinion, give the verdict without starting an interview.
+
 ## Give an actionable opinion
 
 Explain agreement and disagreement. Distinguish established error, uncertainty, and trade-off; do not give equal weight to unequally supported arguments. For practical advice, turn the decisive objection into a better approach and explain its cost or limit. State what would change the opinion, then conclude when the evidence suffices for the judgment requested.

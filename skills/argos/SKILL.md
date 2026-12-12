@@ -17,6 +17,8 @@ Before production at scale, when an uncertain usage assumption risks costly rewo
 
 Adapt the mode and examples with [the tests and feedback protocol](references/tests-and-feedback.md), only for the present need.
 
+When an outcome surprises the user, also explain how they could have reached it unintentionally. Where relevant, compare a fresh start with saved state, or a guided attempt with an unfamiliar case. Check whether a shortcut allows success without the intended skill. Choose the comparison that could change the fix. Start from an existing report without routinely asking the user to retry.
+
 ## Critique the result and explanations
 
 Separate observation, expectation, interpretation, preference, example solution, and decision. Do not automatically adopt the user's diagnosis or defend the agent's work. State the concrete gap and its consequence. A presentation problem can exist without an engine failure; a clear preference is not an error to refute.

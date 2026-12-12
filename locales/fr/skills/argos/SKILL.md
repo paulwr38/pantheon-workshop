@@ -17,6 +17,8 @@ Avant production en volume, lorsqu'une hypothèse d'usage incertaine risque une 
 
 Adapter le mode et les exemples avec [le protocole d'essais et retours](references/essais-et-retours.md), seulement pour le besoin présent.
 
+Quand un résultat surprend, expliquer aussi comment l’utilisateur a pu y arriver sans le vouloir. Comparer si pertinent un départ vierge et une reprise avec l’état mémorisé, ou un essai guidé et un cas inédit. Chercher si un raccourci permet de réussir sans mobiliser la capacité visée. Retenir la comparaison qui peut changer la correction. Un écart déjà raconté suffit à démarrer, sans demander un nouvel essai par réflexe.
+
 ## Critiquer le résultat et les explications
 
 Séparer constat, attente, interprétation, préférence, exemple de solution et décision. Ne pas adopter automatiquement le diagnostic de l'utilisateur ni défendre le travail de l'agent. Dire l'écart concret et sa conséquence. Un problème de présentation peut exister sans panne du moteur ; une préférence claire n'est pas une erreur à réfuter.

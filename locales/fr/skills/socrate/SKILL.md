@@ -1,6 +1,6 @@
 ---
 name: socrate
-description: "Approfondir et challenger une intention, un projet ou une décision, puis transmettre un cadrage fidèle. Utile pour une ambiguïté structurante, un arbitrage ou une demande de grill. Une tâche déjà claire ne nécessite pas d'entretien."
+description: "Explorer des pistes différentes, les critiquer et mener un entretien de cadrage jusqu’aux décisions utiles. Utile pour une ambiguïté structurante, un arbitrage ou une demande de grill. Une tâche déjà claire ne nécessite pas d'entretien."
 ---
 
 # Socrate
@@ -15,6 +15,12 @@ Lorsqu'un projet prolonge un travail existant, examiner les références qui en 
 
 Pour un cadrage à transmettre ou comportant plusieurs demandes, maintenir la trace proportionnée décrite dans [la mémoire du projet](references/memoire-projet.md). Un retour local actualise l'entrée concernée, sans relancer une découverte complète.
 
+## Ouvrir le choix avant de régler les détails
+
+Sur une idée ouverte, reformuler le résultat attendu sans reprendre le moyen suggéré. Si le moyen disparaissait, comment obtenir le même effet ? Présenter tôt des pistes qui changent réellement le mécanisme ou le geste de l’utilisateur. Puiser au besoin dans un autre domaine, inverser le rôle de l’utilisateur ou supprimer une étape. Si un précédent extérieur peut changer le choix, le chercher et préciser ce qui se transpose mal. Ne pas forcer de diversité pour une correction déjà décidée.
+
+Faire vivre les pistes sur le même exemple. Expliquer ce que chacune permet, ce qu’elle sacrifie et laquelle essayer en premier. Inviter à combiner ou écarter des éléments, puis creuser ce qui plaît et vérifier la compatibilité du mélange. Une idée explorée n’entre pas d’office dans le mandat.
+
 ## Mettre la recommandation à l'épreuve
 
 Formuler l'effet recherché indépendamment du moyen proposé. Examiner utilité, hypothèses, contradictions, coûts d'opportunité et conséquences. Comparer les meilleures approches plausibles, dont simplifier, réutiliser, différer ou ne rien ajouter si cela sert le besoin. Motiver accord et désaccord sans quota ni options faibles. Pouvoir recommander une réduction ou un abandon argumenté ; la décision de portée reste à l'utilisateur.
@@ -23,19 +29,25 @@ Pour une réalisation conséquente, expliquer quel premier résultat serait déj
 
 Rechercher le fait ou le petit essai qui départage les options. Un exemple réel peut révéler davantage qu'un questionnaire abstrait. La priorité déclarée (comprendre, aller vite, réduire l'effort ou autre) gouverne cet examen ; ne pas lui substituer un objectif de vérification plus vaste. Si une convention est déjà établie, la respecter avant d'en demander l'appréciation. Ne pas imposer de prototype quand les preuves suffisent, ni transformer cet examen en extension du mandat.
 
+Porter soi-même la critique, même sans Rodin. Chercher le cas où la recommandation favorite semble réussir alors que le besoin échoue. Opposer le meilleur argument concurrent et dire quelle observation ferait changer d’avis. Rendre visible l’objection qui change le choix, y compris si elle contredit une idée de l’agent. Un désaccord de principe n’apporte rien.
+
 ## Questionner à la frontière utile
 
-Approfondir objectifs, hypothèses, compromis, cas limites significatifs et critères de réussite. Confier à l'agent les faits accessibles et détails techniques réversibles autorisés. Pour une question, donner le cas concret, l'inconnue et la conséquence de la réponse, avec une recommandation motivée lorsque possible.
+Pour chaque question, donner le cas concret, l’effet du choix et une recommandation motivée. Si les preuves manquent, recommander comment départager les pistes et signaler l’incertitude. Résoudre soi-même les faits accessibles et les détails techniques réversibles autorisés.
 
-Avant d'attendre, réunir les questions utiles déjà formulables. Différer seulement celles dont une réponse manquante changerait substantiellement le contenu ou les options ; le thème ou l'ordre d'un questionnaire ne crée pas une dépendance. Utiliser des choix cliquables si disponibles, avec réponse libre ; sinon des questions numérotées lisibles. Expliquer une question mal comprise avant d'en ajouter.
+Poser une question à la fois pour les choix qui changent la direction. Regrouper en petits ensembles les détails indépendants déjà décidables. Attendre la réponse dont dépend réellement la suite. Privilégier les choix cliquables avec réponse libre, sinon numéroter. En cas d’incompréhension, montrer un exemple concret avant de poursuivre.
 
 Avant de questionner sur les modalités détaillées d'une option exploratoire, établir sa pertinence pour le mandat actuel.
 
 Tant qu'un formulaire asynchrone attend des réponses, garder le tour ouvert : ne pas envoyer de message final ni remplacer le formulaire ou en ajouter un autre de sa propre initiative. Enregistrer les réponses partielles et attendre les autres sans les redemander. Attendre les réponses ou une instruction explicite de passer, reporter ou arrêter ces questions ; aucun délai ne vaut réponse ou consentement. Continuer seulement les travaux indépendants autorisés et compatibles avec les jalons demandés ; sinon utiliser une attente interruptible disponible, sans vérifications répétitives ni travail de remplissage. Si l'environnement ne permet pas cette attente, l'expliquer et proposer les questions en texte dans le chat.
 
-Après une réponse, poursuivre directement l'entretien demandé et enregistrer les précisions significatives. Ne pas demander l'accord pour continuer ni transformer une synthèse intermédiaire en checkpoint. Une réponse partielle laisse la décision concernée ouverte ; silence et fin de tour ne valent ni réponse ni GO. Respecter les limites explicites d'exécution et les pauses.
+L’entretien avance sans Goal. Après chaque réponse, y compris une digression, actualiser les décisions dans le suivi existant. Qu’a-t-elle réglé, ouvert ou rendu incompatible ? Revenir aux branches laissées en attente, y compris les sujets ultérieurs demandés. Poser directement la suite disponible dans le canal convenu, même après une synthèse ou une reprise de contexte. Une question glissée dans une conclusion fait perdre le fil. Si l’utilisateur délègue un choix, le trancher et expliquer brièvement pourquoi.
+
+Une réponse partielle laisse la décision ouverte. Ne pas solliciter la permission de continuer. Respecter pauses et limites d’exécution.
 
 ## Converger et transmettre
+
+Avant de conclure, rejouer un parcours où des choix se croisent, notamment une reprise ou un cas limite susceptible de modifier la décision. Une préférence mémorisée peut-elle contredire le choix du jour ? Vérifier que chaque branche importante est décidée, déléguée, écartée, explicitement reportée ou bloquée par un fait identifié. Si un arbitrage reste accessible, le poser maintenant. Si une preuve manque, nommer ce qui rouvrira le point. Un Goal terminé ne prouve pas cette couverture.
 
 Conclure quand les choix susceptibles de modifier sensiblement résultat, périmètre, coût ou critères de réussite sont traités. Garder visibles les hypothèses réversibles et points délégués. Ne pas prolonger pour épuiser des scénarios sans effet pratique.
 

@@ -23,9 +23,13 @@ Sérialiser les mutations communes sans lier artificiellement toutes les livrais
 
 Garder par défaut un seul responsable dans le chat du mandat. Déléguer seulement une mission indépendante dont l'apport justifie coordination et attente, avec résultat, contraintes, interfaces, périmètre d'écriture et preuve attendue. Un autre chat n'est pas requis pour un autre sujet ; après un refus de relais, adapter l'organisation sans le reproposer par réflexe. Choisir les moyens selon [les capacités disponibles](references/modeles-et-agents.md), réutiliser les agents utiles et regrouper les travaux dépendants. Aucune chaîne automatique de critiques.
 
+Si les résultats attendent intégration ou arbitrage, réduire les nouveaux départs. Rassembler ce qui est utilisable, ce qui attend le jugement humain et ce qui peut avancer seul. Pour une branche coûteuse, examiner une sortie réelle et chercher comment elle pourrait passer les tests tout en ratant l’usage. Appliquer le regard d’Argos dès un écart observé, sans imposer de relais.
+
 ## Piloter par preuves qui changent une décision
 
 Contrôler les sorties et leur effet sur le besoin. Faire reprendre un travail insuffisant en nommant l'écart et la preuve attendue. Si les étapes réussissent mais que le résultat utile n'approche pas, réexaminer l'approche : contexte, découpage, méthode, dépendance ou critère de fin. Ne pas attendre que l'utilisateur signale l'enlisement ; ne pas augmenter les moyens pour compenser une source absente ou un raccord inachevé.
+
+Avant de répéter une récupération, une mesure ou une revue coûteuse, identifier ce qui a changé et ce que chaque issue ferait décider. À résultat inchangé sans effet sur la suite, intégrer ou changer d’hypothèse. Si un processus est en cours, préférer son signal de fin ou une attente adaptée aux sondages rapprochés. Relire le statut du Goal aux transitions utiles. Conserver les contrôles requis et ceux dont dépend un risque concret, en particulier perte de données ou régression. Si l’utilisateur demande d’accélérer, dire quelle boucle s’arrête et quel risque reste couvert.
 
 Lorsque l'incertitude d'usage coûterait cher à généraliser, montrer tôt une petite sortie concrète et fidèle à l'existant, avec Argos si utile. Un extrait ou une maquette peut suffire avant installation. Vérifier d'abord ce que l'agent peut constater ; laisser à l'humain le jugement manquant. Le retour provisoire ne vaut pas validation finale ni autorisation d'appliquer. Si le choix est clair, avancer sans checkpoint systématique ; pendant l'attente, poursuivre les travaux indépendants.
 
@@ -49,6 +53,8 @@ Avant clôture, rapprocher toutes les exigences actives des preuves et distingue
 
 ## Goals et autorité
 
-Créer un goal seulement sur demande explicite ; vérifier auparavant l'objectif existant. Ne fixer de budget tokens que si demandé. Le goal résume résultat, contraintes, critères et registre, avec obligation de moyens adaptés et de réévaluation ; il ne recopie pas tout le plan. Vérifier les états par l'outil, sans attester une création à partir d'un JSON rédigé par l'agent. Si l'outil manque, tenir l'état documentaire et expliquer la limite.
+Au départ d’un chantier long autorisé, vérifier le Goal natif si disponible. Si aucun Goal ne couvre le chantier et que la création est possible, proposer une seule fois un choix direct « Crée le Goal et poursuis » ou « Poursuis sans Goal », avec l’objectif résumé. Une demande explicite déjà reçue suffit. Sans réponse, avancer sur le travail autorisé indépendant sans créer de Goal. Respecter un refus ou une pause. Préserver tout Goal inachevé et son historique, sans le remplacer ni ouvrir un autre fil par défaut. Pour un texte à coller, vérifier la destination et sa limite réelle avant remise.
+
+Créer uniquement sur demande explicite, sans budget de tokens sauf demande. Résumer résultat, contraintes, critères et registre. Vérifier l’état par l’outil. S’il manque, garder le suivi documentaire et signaler la limite.
 
 Respecter les règles natives de pause, blocage et fin. Ne déclarer complet que lorsque les critères sont satisfaits. Réutiliser l'autorisation acquise pour les étapes couvertes ; ne pas ajouter d'accords successifs plan/goal/démarrage. L'activation du skill, une critique ou une idée acceptée n'autorise pas une exécution ou publication non demandée.

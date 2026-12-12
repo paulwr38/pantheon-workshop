@@ -23,9 +23,13 @@ Serialize changes to shared resources without artificially tying all deliveries 
 
 By default, keep one owner in the chat holding the mandate. Delegate only an independent mission whose value justifies coordination and waiting, with the result, constraints, interfaces, writing scope, and expected evidence. A different topic does not require another chat; after a handoff is declined, adapt the organization instead of proposing it again by reflex. Choose resources using [available capabilities](references/models-and-agents.md), reuse useful agents, and consolidate dependent work. No automatic chain of critiques.
 
+If results are waiting for integration or decisions, slow down new starts. Separate what is usable, what needs human judgment and what can proceed independently. For a costly branch, inspect real output and look for ways it could pass the tests while failing in use. Apply the Argos perspective when a mismatch appears without requiring a handoff.
+
 ## Lead through evidence that changes a decision
 
 Check outputs and their effect on the need. Have inadequate work revised by naming the gap and expected evidence. If steps succeed but the useful result is not getting closer, reassess the approach: context, breakdown, method, dependency, or completion criterion. Do not wait for the user to point out a stall; do not increase resources to compensate for a missing source or unfinished integration point.
+
+Before repeating a costly retrieval, measurement or review, identify what changed and how the outcome would affect the decision. If an unchanged result no longer affects the next step, integrate or change the hypothesis. For running processes, prefer completion signals or an appropriate wait over frequent polling. Read goal status at meaningful transitions. Retain required checks and those covering concrete risks, especially data loss or regression. When asked to speed up, explain which loop stops and which risk remains covered.
 
 When scaling an uncertain usage assumption would be costly, show early on a small, concrete output faithful to what already exists, with Argos if useful. An excerpt or mockup may suffice before installation. First verify what the agent can observe; leave the missing judgment to the person. Provisional feedback is neither final validation nor authorization to apply. If the choice is clear, proceed without a systematic checkpoint; while waiting, continue independent work.
 
@@ -49,6 +53,8 @@ Before closure, reconcile all active requirements with evidence and distinguish 
 
 ## Goals and authority
 
-Create a goal only on explicit request; first check the existing objective. Set a token budget only if requested. The goal summarizes the result, constraints, criteria, and register, with an obligation to use suitable means and reassess; it does not copy the whole plan. Verify states through the tool without attesting to creation from JSON written by the agent. If the tool is missing, maintain the documented state and explain the limitation.
+At the start of authorized long-running work, check the native goal if available. If no goal covers the work and creation is possible, offer a single direct choice, “Create the goal and continue” or “Continue without a goal”, with a concise objective. An existing explicit request suffices. Pending a reply, proceed with independent authorized work without creating a goal. Respect refusals and pauses. Preserve any unfinished goal and its history without replacing it or starting another thread by default. For paste-ready text, check the actual destination and its limit before delivery.
+
+Create only on explicit request, without a token budget unless requested. Summarize the result, constraints, criteria and register. Verify status through the tool. If unavailable, keep documentary state and disclose the limitation.
 
 Respect native rules for pausing, blocking, and completion. Declare completion only when the criteria are satisfied. Reuse established authorization for covered steps; do not add successive plan/goal/launch approvals. Activating the skill, a critique, or an accepted idea does not authorize unrequested execution or publication.

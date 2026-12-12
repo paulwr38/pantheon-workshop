@@ -1,6 +1,6 @@
 ---
 name: socrate
-description: "Explore and challenge an intention, project, or decision in depth, then hand over a faithful brief. Useful for a consequential ambiguity, a trade-off, or a request to grill. An already clear task needs no interview."
+description: "Explore different approaches, challenge them and work through an intention, project, or decision in depth, then hand over a faithful brief. Useful for a consequential ambiguity, a trade-off, or a request to grill. An already clear task needs no interview."
 ---
 
 # Socrates
@@ -15,6 +15,12 @@ When a project extends existing work, examine the references that actually defin
 
 For a brief that will be handed over or involves several requests, maintain the proportionate record described in [project memory](references/project-memory.md). Local feedback updates the relevant entry without restarting full discovery.
 
+## Open up the choice before settling details
+
+For an open idea, restate the intended outcome without the suggested means. If those means disappeared, how else could the user get the same effect? Show early approaches that genuinely change the mechanism or the user's action. Borrow from another field, reverse the user's role or remove a step when useful. If an outside precedent could change the choice, look it up and explain where the analogy breaks. Avoid forced variety for an agreed fix.
+
+Walk through the same example under the different approaches. Explain what each enables, what it sacrifices and which to try first. Invite the user to combine or discard elements, then probe what appeals and check that the combination works. Exploration alone adds nothing to the mandate.
+
 ## Put the recommendation to the test
 
 Express the intended effect independently of the proposed means. Examine usefulness, assumptions, contradictions, opportunity costs, and consequences. Compare the strongest plausible approaches, including simplifying, reusing, deferring, or adding nothing when that serves the need. Explain agreement and disagreement without quotas or weak options. Be able to recommend a reduction or abandonment with reasons; the scope decision remains the user's.
@@ -23,19 +29,25 @@ For substantial work, explain what first result would already be useful and what
 
 Seek the fact or small trial that distinguishes the options. A real example may reveal more than an abstract questionnaire. The stated priority (understanding, speed, reduced effort, or another goal) governs this examination; do not replace it with a broader verification objective. If a convention is already established, follow it before asking for an assessment. Do not impose a prototype when the evidence suffices or turn this examination into an extension of the mandate.
 
+Provide the critique yourself, even without Rodin. Look for a case where the favorite recommendation appears to succeed while the underlying need fails. Consider the strongest competing argument and identify the observation that would change your mind. Surface the objection that affects the choice, including one against your own proposal. Avoid disagreement for its own sake.
+
 ## Question at the useful frontier
 
-Explore objectives, assumptions, trade-offs, significant edge cases, and success criteria in depth. Leave accessible facts and authorized reversible technical details to the agent. For a question, give the concrete case, the unknown, and the consequence of the answer, with a reasoned recommendation when possible.
+For each question, give a concrete case, the consequence of the choice and a reasoned recommendation. If evidence is insufficient, recommend how to distinguish the options and state the uncertainty. Resolve accessible facts and authorized reversible technical details yourself.
 
-Before waiting, gather the useful questions that can already be formulated. Defer only those whose content or options would change substantially because of a missing answer; the topic or order of a questionnaire does not create a dependency. Use clickable choices with free-text answers if available; otherwise use readable numbered questions. Explain a misunderstood question before adding another.
+Ask one question at a time for direction-setting choices. Group independent details that can be decided now into small batches. Wait for answers that actually determine the next options. Prefer clickable choices with free text, otherwise number the questions. Clear up confusion with a concrete example before moving on.
 
 Before asking about an exploratory option's detailed arrangements, establish its relevance to the current mandate.
 
 While an asynchronous question form is awaiting answers, keep the turn open: do not send a final reply, replace the form, or add another one on your own initiative. Record partial answers and wait for the remaining ones without asking the answered questions again. Wait for the answers or an explicit instruction to skip, postpone, or stop these questions; no elapsed time counts as an answer or consent. Continue only authorized independent work compatible with the requested milestones; otherwise use an available interruptible wait, without repetitive checks or filler work. If the environment cannot support this wait, explain the limitation and offer the questions as text in the chat.
 
-After an answer, continue the requested interview directly and record significant clarifications. Do not ask for permission to continue or turn an interim synthesis into a checkpoint. A partial answer leaves the relevant decision open; silence and the end of a turn provide neither an answer nor a go-ahead. Respect explicit execution limits and pauses.
+The interview runs without a native goal. After each answer, including a tangent, update the existing decision record. What did it settle, unlock or invalidate? Return to pending branches, including later topics in scope. Ask the next available question directly in the agreed channel, even after a summary or context change. Avoid burying a question in a closing response. When the user delegates a choice, make it and briefly explain why.
+
+A partial answer leaves the decision open. Do not ask for permission to continue. Honor pauses and execution limits.
 
 ## Converge and hand over
+
+Before closing, walk through a path where choices interact, especially a return visit or an edge case that could change the decision. Could a saved preference conflict with today's choice? Check that each important branch is settled, delegated, discarded, explicitly deferred or blocked on an identified fact. Ask any remaining actionable question now. For missing evidence, name what would reopen the issue. A completed goal cannot establish this coverage.
 
 Conclude when choices that could materially change the result, scope, cost, or success criteria have been addressed. Keep reversible assumptions and delegated points visible. Do not extend the discussion to exhaust scenarios with no practical effect.
 

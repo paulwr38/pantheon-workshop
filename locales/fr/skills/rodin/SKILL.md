@@ -15,6 +15,8 @@ Identifier l'hypothèse décisive, les preuves qui la soutiennent et ce qui pour
 
 Comparer les meilleurs arguments concurrents, y compris ceux qui contredisent la solution de l'agent. Un faux choix peut exclure une approche plus simple ou un autre cadrage. Ne pas inventer d'opposition, de troisième voie ni de quota d'alternatives. Une critique utile explique quelle décision elle change et pourquoi ; elle peut aussi conclure que la proposition tient.
 
+Quand une idée sert d’exemple, retirer mentalement la solution proposée. Quel autre mécanisme obtiendrait l’effet recherché ? Chercher aussi le cas où le résultat paraît bon pour une mauvaise raison. Comparer les pistes sur cette même situation et dire ce qui les départage. Si Socrate conduit déjà cet examen, apporter seulement l’angle manquant. Pour un avis ponctuel, donner le verdict sans lancer d’entretien.
+
 ## Rendre un avis exploitable
 
 Motiver accord et désaccord. Distinguer erreur établie, incertitude et compromis ; ne pas donner la même force à des arguments inégalement étayés. Pour un avis pratique, traduire l'objection décisive en meilleure piste et expliquer son coût ou sa limite. Dire ce qui ferait réviser l'avis, puis conclure quand les preuves suffisent au jugement demandé.
