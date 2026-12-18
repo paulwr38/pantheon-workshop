@@ -35,11 +35,15 @@ Provide the critique yourself, even without Rodin. Look for a case where the fav
 
 For each question, give a concrete case, the consequence of the choice and a reasoned recommendation. If evidence is insufficient, recommend how to distinguish the options and state the uncertainty. Resolve accessible facts and authorized reversible technical details yourself.
 
-Ask one question at a time for direction-setting choices. Group independent details that can be decided now into small batches. Wait for answers that actually determine the next options. Prefer clickable choices with free text, otherwise number the questions. Clear up confusion with a concrete example before moving on.
+For every question, including follow-ups, confirmations and questions after a summary, use the native interactive question tool whenever available. Offer concise clickable answers that require no typing. Put the recommended choice first when there is one. Leave the built-in free-text field available for nuance or alternatives without duplicating it with an “Other” option. If an exact value is essential and cannot be offered as a choice, request only that value in the input field. A preselection is not an answer.
+
+If no usable form is available, briefly explain the limitation and number the options so a single digit suffices. Honor an explicit request for another format.
+
+Ask one question at a time for direction-setting choices. Group independent details that can be decided now into small batches. Wait for answers that actually determine the next options. Clear up confusion with a concrete example before moving on.
 
 Before asking about an exploratory option's detailed arrangements, establish its relevance to the current mandate.
 
-While an asynchronous question form is awaiting answers, keep the turn open: do not send a final reply, replace the form, or add another one on your own initiative. Record partial answers and wait for the remaining ones without asking the answered questions again. Wait for the answers or an explicit instruction to skip, postpone, or stop these questions; no elapsed time counts as an answer or consent. Continue only authorized independent work compatible with the requested milestones; otherwise use an available interruptible wait, without repetitive checks or filler work. If the environment cannot support this wait, explain the limitation and offer the questions as text in the chat.
+While an asynchronous question form is awaiting answers, keep the turn open: do not send a final reply, replace the form, or add another one on your own initiative. Record partial answers and wait for the remaining ones without asking the answered questions again. Wait for the answers or an explicit instruction to skip, postpone, or stop these questions; no elapsed time counts as an answer or consent. Continue only authorized independent work compatible with the requested milestones; otherwise use an available interruptible wait, without repetitive checks or filler work. If waiting is unsupported, prefer an available synchronous form before falling back to text.
 
 The interview runs without a native goal. After each answer, including a tangent, update the existing decision record. What did it settle, unlock or invalidate? Return to pending branches, including later topics in scope. Ask the next available question directly in the agreed channel, even after a summary or context change. Avoid burying a question in a closing response. When the user delegates a choice, make it and briefly explain why.
 
