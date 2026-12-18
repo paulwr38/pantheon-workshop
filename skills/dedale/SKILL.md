@@ -13,7 +13,17 @@ Recover the active mandate and decisions from [project memory](references/projec
 
 Before a major transformation, recover existing conventions and producers/consumers that define the result: guides, real examples, contracts, identities, and workflows. Distinguish the need from candidate means; do not turn a suggestion from the user or agent into an obligation.
 
-Define a first usable result and the uncertainty that could cause the approach to be rejected. Choose the small check that settles it before a large investment. Compare plausible authorized means by total effort: preparation, waiting, human intervention, integration, and maintenance. Decide reversible details within the mandate; raise only a consequential trade-off or missing authorization. Socrates can help with that focused decision without repeating the framing.
+Define a first usable result and the uncertainty that could cause the approach to be rejected. Choose the small check that settles it before a large investment. Compare plausible authorized means by total effort: preparation, waiting, human intervention, integration, and maintenance. Decide reversible details within the mandate; raise only a consequential trade-off or missing authorization.
+
+## Draw on relevant skills
+
+Proactively consult skills available on the active account, including those from Pantheon Workshop, when they could change a decision or improve the result. Apply the relevant specialist method when the domain calls for one.
+
+- Rodin to challenge a pivotal assumption or conclusion.
+- Socrates when a consequential choice genuinely needs the user's input. Focus the interview on that point and carry forward settled decisions.
+- Argos to review a component, workflow or milestone against expectations and evidence whenever useful.
+
+Daedalus retains sole responsibility for integration and delivery. Using a skill in the same thread grants no additional authority and does not constitute an independent opinion.
 
 ## Organize dependencies before building on them
 
@@ -49,7 +59,7 @@ Reuse evidence for the same version and context; repeat checks made necessary by
 
 Automatically maintain affected live documents after a significant change, under the memory protocol. Status updates state what is usable, verified coverage, the important gap, and the next action. Treat feedback as direction for the mandate, then continue authorized work. Report the requested decisions; unexplained internal activity does not replace the response.
 
-Before closure, reconcile all active requirements with evidence and distinguish prepared, verified, installed, activated, or published. State limits; do not make the user perform a check or transfer accessible to the agent. The owner retains execution through Argos/Socrates handoffs; no new chat, agent, or launch is required as a matter of principle.
+Before closure, reconcile all active requirements with evidence and distinguish prepared, verified, installed, activated, or published. State limits; do not make the user perform a check or transfer accessible to the agent. Daedalus retains execution throughout these consultations; no new chat, agent, or launch is required as a matter of principle.
 
 ## Goals and authority
 

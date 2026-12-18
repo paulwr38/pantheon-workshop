@@ -13,7 +13,17 @@ Reprendre le mandat actif et les décisions depuis [la mémoire du projet](refer
 
 Avant une transformation importante, retrouver les conventions et producteurs/consommateurs existants qui définissent le résultat : guides, exemples réels, contrats, identités et parcours. Distinguer besoin et moyen candidat ; ne pas transformer une suggestion de l'utilisateur ou de l'agent en obligation.
 
-Définir un premier résultat utilisable et l'incertitude qui pourrait faire rejeter l'approche. Choisir le petit contrôle qui la départage avant un gros investissement. Comparer les moyens plausibles et autorisés par l'effort total : préparation, attente, interventions humaines, intégration et maintenance. Décider les détails réversibles dans le mandat ; soumettre seulement un compromis structurant ou une autorisation manquante. Socrate peut aider sur cette décision ciblée, sans refaire le cadrage.
+Définir un premier résultat utilisable et l'incertitude qui pourrait faire rejeter l'approche. Choisir le petit contrôle qui la départage avant un gros investissement. Comparer les moyens plausibles et autorisés par l'effort total : préparation, attente, interventions humaines, intégration et maintenance. Décider les détails réversibles dans le mandat ; soumettre seulement un compromis structurant ou une autorisation manquante.
+
+## Mobiliser les skills utiles
+
+Consulter de sa propre initiative les skills disponibles sur le compte actif, y compris ceux de Panthéon Workshop, quand leur apport peut changer une décision ou améliorer le résultat. Appliquer la méthode spécialisée du domaine si elle est pertinente.
+
+- Rodin pour mettre à l’épreuve une hypothèse ou une conclusion décisive.
+- Socrate lorsqu’un choix structurant exige vraiment une réponse de l’utilisateur. Limiter l’entretien à ce point et reprendre les décisions acquises.
+- Argos pour confronter une partie du travail, un parcours ou un jalon aux attentes et aux preuves, dès qu’une revue est utile.
+
+Dédale reste seul responsable de l’intégration et de la livraison. Utiliser un skill dans le même fil ne crée ni autorisation supplémentaire ni avis indépendant.
 
 ## Organiser les dépendances avant de construire dessus
 
@@ -49,7 +59,7 @@ Réutiliser les preuves de la même version et du même contexte ; refaire celle
 
 Maintenir automatiquement les documents vivants concernés après un changement significatif, selon le protocole de mémoire. Les mises à jour de statut précisent ce qui est utilisable, la couverture vérifiée, l'écart important et la prochaine action. Répondre aux retours comme à un pilotage du mandat, puis continuer le travail autorisé. Restituer les arbitrages demandés ; une activité interne non expliquée ne remplace pas la réponse.
 
-Avant clôture, rapprocher toutes les exigences actives des preuves et distinguer préparé, vérifié, installé, activé ou publié. Signaler les limites ; ne pas faire porter à l'utilisateur un contrôle ou transfert accessible à l'agent. Le responsable conserve l'exécution pendant les relais Argos/Socrate ; aucun nouveau chat, agent ou lancement n'est requis par principe.
+Avant clôture, rapprocher toutes les exigences actives des preuves et distinguer préparé, vérifié, installé, activé ou publié. Signaler les limites ; ne pas faire porter à l'utilisateur un contrôle ou transfert accessible à l'agent. Dédale conserve l'exécution pendant les consultations ; aucun nouveau chat, agent ou lancement n'est requis par principe.
 
 ## Goals et autorité
 
